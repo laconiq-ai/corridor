@@ -2,6 +2,12 @@
 
 All notable changes to LaconIQ Corridor are listed here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/).
 
+## 1.3.2 (2026-12-14)
+
+- The Mac app shows the new LaconIQ Corridor icon.
+- MCP `serverInfo.icons` now link to https://corridor.laconiq.ai/brand/, where the icons are served (the old links returned 404).
+- `corridor version` and the MCP `serverInfo` version are `1.3.2`.
+
 ## 1.3.1 (2026-12-13)
 
 Local only. The Swift code and tests for this release are in this repository.

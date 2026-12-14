@@ -9,8 +9,8 @@
 </p>
 
 <p align="center">
-  <a href="https://corridor.laconiq.ai/releases/LaconIQ-Corridor-1.3.1.dmg"><b>Download for Mac</b></a>
-  &nbsp;|&nbsp; Version 1.3.1 &nbsp;|&nbsp; macOS 13 or later &nbsp;|&nbsp; Free, Apache 2.0
+  <a href="https://corridor.laconiq.ai/releases/LaconIQ-Corridor-1.3.2.dmg"><b>Download for Mac</b></a>
+  &nbsp;|&nbsp; Version 1.3.2 &nbsp;|&nbsp; macOS 13 or later &nbsp;|&nbsp; Free, Apache 2.0
 </p>
 
 LaconIQ Corridor is a free, local MCP server and command line tool. It lets AI apps such as Claude, Cursor and Codex see your screen, read and write files in folders you allow, and run commands. It runs on your Mac only. It needs no account and sends nothing to LaconIQ.
@@ -83,16 +83,16 @@ scripts/test.sh
 ## Verify your download
 
 ```sh
-shasum -a 256 LaconIQ-Corridor-1.3.1.dmg
-shasum -a 256 LaconIQ-Corridor-1.3.1-macos-universal.app.zip
-shasum -a 256 laconiq-corridor-1.3.1-macos-universal.tar.gz
+shasum -a 256 LaconIQ-Corridor-1.3.2.dmg
+shasum -a 256 LaconIQ-Corridor-1.3.2-macos-universal.app.zip
+shasum -a 256 laconiq-corridor-1.3.2-macos-universal.tar.gz
 ```
 
 | File | sha256 |
 |---|---|
-| [`LaconIQ-Corridor-1.3.1.dmg`](https://corridor.laconiq.ai/releases/LaconIQ-Corridor-1.3.1.dmg) | `021b9ddb0f79c67ff95f60d20ee242b0ca0f578d15db53ab5cc304285e062a11` |
-| [`LaconIQ-Corridor-1.3.1-macos-universal.app.zip`](https://corridor.laconiq.ai/releases/LaconIQ-Corridor-1.3.1-macos-universal.app.zip) | `cbd063c034a4d210065d3bc23c97268593f53354b1fdf99724e36d7c80b83a72` |
-| [`laconiq-corridor-1.3.1-macos-universal.tar.gz`](https://corridor.laconiq.ai/releases/laconiq-corridor-1.3.1-macos-universal.tar.gz) | `851d4e2035ba3b7b33ff613c432a4338e99b0664a554c20313e5ec92641bf9cc` |
+| [`LaconIQ-Corridor-1.3.2.dmg`](https://corridor.laconiq.ai/releases/LaconIQ-Corridor-1.3.2.dmg) | `f7b6fb03bfe22240350b3f2309e34e5441b49d75bc6d0b59cd42c03d0e78388d` |
+| [`LaconIQ-Corridor-1.3.2-macos-universal.app.zip`](https://corridor.laconiq.ai/releases/LaconIQ-Corridor-1.3.2-macos-universal.app.zip) | `2e076f0d8a14996a763473f934ab493103dbe66db984169c9c630d7222ddcb33` |
+| [`laconiq-corridor-1.3.2-macos-universal.tar.gz`](https://corridor.laconiq.ai/releases/laconiq-corridor-1.3.2-macos-universal.tar.gz) | `b2ee1a64a879705ce8945bf23e3096155a927a057c4086c69a7ac1c19148cd7c` |
 
 All three are signed with a Developer ID certificate (LACONIQ LLC, Team ID X93V4P7UJ5) and notarized by Apple.
 

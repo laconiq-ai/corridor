@@ -12,12 +12,12 @@ public enum CorridorIdentity {
     public static let displayName = "LaconIQ Corridor"
     public static let packageId = "laconiq-corridor"
     /// MCP `serverInfo.version`. `corridor version` reports this with the handshake.
-    public static let version = "1.3.1"
+    public static let version = "1.3.2"
     public static let command = "corridor"
     public static let appId = "com.laconiq.corridor"
     public static let page = "https://corridor.laconiq.ai"
 
-    /// Handshake shown to users: package id and version (`laconiq-corridor 1.3.1`).
+    /// Handshake shown to users: package id and version (`laconiq-corridor 1.3.2`).
     public static let handshake = "\(packageId) \(version)"
 
     /// One lifetime for approval tickets and element locators: 15 minutes.
@@ -35,13 +35,13 @@ public enum CorridorIdentity {
     public static var serverIcons: [[String: Any]] {
         [
             [
-                "src": "\(page)/corridor-icon-light.svg",
+                "src": "\(page)/brand/corridor-icon-light.svg",
                 "mimeType": "image/svg+xml",
                 "sizes": ["any"],
                 "theme": "light"
             ],
             [
-                "src": "\(page)/corridor-icon-dark.svg",
+                "src": "\(page)/brand/corridor-icon-dark.svg",
                 "mimeType": "image/svg+xml",
                 "sizes": ["any"],
                 "theme": "dark"

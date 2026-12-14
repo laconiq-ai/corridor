@@ -8,7 +8,7 @@ import Foundation
 enum CorridorSetupEngine {
     static let appDisplayName = "LaconIQ Corridor"
     static let bundleIdentifier = "com.laconiq.corridor"
-    static let targetVersion = "1.3.1"
+    static let targetVersion = "1.3.2"
     static let serverKey = "laconiq-corridor"
 
     enum AIClient: String, CaseIterable {
