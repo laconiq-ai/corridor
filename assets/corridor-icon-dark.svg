@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="LaconIQ Corridor dark icon">
+  <rect width="128" height="128" rx="28" fill="#0F172A"/>
+  <path d="M26 98V56C26 35.013 43.013 18 64 18s38 17.013 38 38v42" fill="none" stroke="#334155" stroke-width="8" stroke-linecap="round"/>
+  <path d="M38 98V56c0-14.359 11.641-26 26-26s26 11.641 26 26v42" fill="none" stroke="#0284C7" stroke-width="8" stroke-linecap="round"/>
+  <path d="M50 86V56c0-7.732 6.268-14 14-14s14 6.268 14 14v30z" fill="#E0F2FE" fill-opacity="0.16" stroke="#38BDF8" stroke-width="4" stroke-linejoin="round"/>
+  <line x1="50" y1="86" x2="34" y2="102" stroke="#38BDF8" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="78" y1="86" x2="94" y2="102" stroke="#38BDF8" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="20" y1="102" x2="108" y2="102" stroke="#475569" stroke-width="6" stroke-linecap="round"/>
+  <path d="M64 49l10.5 4.2v7.8c0 7-4.5 13.1-10.5 15.4-6-2.3-10.5-8.4-10.5-15.4v-7.8L64 49z" fill="#38BDF8"/>
+  <circle cx="64" cy="59.5" r="2.4" fill="#0F172A"/>
+  <path d="M62.7 61h2.6l.8 5h-4.2l.8-5z" fill="#0F172A"/>
+</svg>

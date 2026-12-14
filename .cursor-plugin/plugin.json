@@ -1,0 +1,23 @@
+{
+  "name": "laconiq-corridor",
+  "displayName": "LaconIQ Corridor",
+  "version": "1.3.1",
+  "description": "Free local macOS MCP server: screen and app control, files and commands, with your approval for every change.",
+  "author": {
+    "name": "LACONIQ LLC",
+    "url": "https://laconiq.ai"
+  },
+  "license": "Apache-2.0",
+  "logo": "assets/corridor-icon-dark.svg",
+  "mcpServers": {
+    "laconiq-corridor": {
+      "command": "corridor",
+      "args": [
+        "--profile",
+        "commander",
+        "--use-grants",
+        "mcp"
+      ]
+    }
+  }
+}

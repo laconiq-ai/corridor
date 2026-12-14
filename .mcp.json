@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "laconiq-corridor": {
+      "command": "corridor",
+      "args": [
+        "mcp"
+      ]
+    }
+  }
+}

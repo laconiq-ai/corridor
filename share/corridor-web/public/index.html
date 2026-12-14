@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en" data-theme-mode="auto">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LaconIQ Corridor v1.3 - Connect Your AI Apps to Your Mac Safely</title>
+  <meta name="description" content="Connect Claude, Cursor, Codex, and Gemini to your Mac with one command, free and local. Every click, command, or file change pauses for your approval by default, unless you turn on time-boxed folder rules in your dashboard." />
+  <link rel="icon" type="image/png" href="brand/favicon-32.png" />
+  <link rel="stylesheet" href="styles/portal.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand-cluster">
+        <a href="#overview" class="brand-link" id="brand-home-link" aria-label="LaconIQ Corridor Home">
+          <img src="brand/corridor-app-icon-light.png" alt="" width="28" height="28" class="brand-icon-light" />
+          <img src="brand/corridor-app-icon-dark.png" alt="" width="28" height="28" class="brand-icon-dark" />
+          <span class="brand-name">LaconIQ Corridor</span>
+          <span class="brand-version">v1.3</span>
+        </a>
+      </div>
+
+      <nav class="primary-view-tabs" aria-label="Portal views">
+        <button type="button" class="view-tab is-active" id="top-view-overview" data-route="overview">
+          Overview &amp; 1-Command Setup
+        </button>
+        <button type="button" class="view-tab" id="top-view-dashboard" data-route="dashboard">
+          Permissions Dashboard
+          <span class="badge-pill badge-needs" id="needs-you-top-badge" aria-label="Pending approvals">2</span>
+        </button>
+      </nav>
+
+      <div class="header-controls">
+        <button type="button" class="cmd-trigger" id="cmd-k-trigger" aria-label="Open quick jump command palette">
+          <span>Quick Jump</span>
+          <kbd>Cmd+K</kbd>
+        </button>
+
+        <div class="theme-switcher" role="group" aria-label="Appearance mode">
+          <button type="button" class="theme-btn is-active" data-theme-set="auto" aria-pressed="true">Auto</button>
+          <button type="button" class="theme-btn" data-theme-set="light" aria-pressed="false">Light</button>
+          <button type="button" class="theme-btn" data-theme-set="dark" aria-pressed="false">Dark</button>
+        </div>
+
+        <a class="btn btn-secondary btn-sm" href="https://corridor.laconiq.ai/releases/LaconIQ-Corridor-1.3.1.dmg" download>
+          Download Mac App
+        </a>
+        <button type="button" class="btn btn-primary btn-sm" id="header-open-dashboard">
+          Open Dashboard
+        </button>
+      </div>
+    </div>
+
+    <div class="daemon-status-strip is-sandbox" id="global-mode-banner" role="status" aria-live="polite">
+      <div class="daemon-status-inner">
+        <div>
+          <span class="status-indicator-dot" id="global-mode-dot" aria-hidden="true"></span>
+          <strong id="global-mode-text">
+            Interactive Sandbox Preview - Simulated Data Only (Run "corridor up" in Terminal to control your Mac live)
+          </strong>
+        </div>
+        <div class="daemon-status-actions">
+          <button type="button" class="strip-link-btn" id="retry-daemon-btn">Check Local Mac Connection</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div id="overview"></div>
+    <!-- VIEW 1: NOVICE ZERO-CONFIG OVERVIEW & 4-STEP VISUAL GUIDE -->
+    <div id="view-overview" class="portal-view is-active">
+      <section class="hero-section">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <div class="eyebrow-pill">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              macOS Exclusive · macOS 13+ on Apple Silicon &amp; Intel · Zero Config Files
+            </div>
+            <h1 class="hero-title">
+              Connect your AI apps to your Mac with one command.
+            </h1>
+            <p class="hero-promise">
+              Every click, command, or file change pauses for your approval by default, unless you turn on time-boxed folder rules in your dashboard.
+            </p>
+
+            <div class="hero-cta-row">
+              <a class="btn btn-primary btn-lg" href="https://corridor.laconiq.ai/releases/LaconIQ-Corridor-1.3.1.dmg" download>
+                Download Mac App (.dmg)
+              </a>
+              <button type="button" class="btn btn-secondary btn-lg" id="hero-open-dashboard">
+                Open Permissions Dashboard
+              </button>
+            </div>
+            <p class="hero-meta-note">
+              macOS Exclusive desktop release (<code>LaconIQ-Corridor-1.3.1.dmg</code> for macOS 13+ Apple Silicon &amp; Intel; Windows and Linux are not supported in the desktop installer).
+            </p>
+            <p class="hero-meta-note">
+              Corridor is free, open source (Apache 2.0), and runs locally with <code>corridor up</code>. This dashboard and the Corridor server run only on your Mac.
+            </p>
+          </div>
+
+          <div class="hero-terminal-card panel-card">
+            <div class="terminal-card-header">
+              <span class="card-kicker">1-Command Novice Setup</span>
+              <span class="safe-pill">Zero Dotfiles Needed</span>
+            </div>
+
+            <div class="install-tabs" role="tablist" aria-label="Install command options">
+              <button type="button" role="tab" class="install-tab is-active" data-install-tab="up" aria-selected="true">
+                1-Command Start
+              </button>
+              <button type="button" role="tab" class="install-tab" data-install-tab="full" aria-selected="false">
+                Homebrew + Start
+              </button>
+              <button type="button" role="tab" class="install-tab" data-install-tab="brew" aria-selected="false">
+                Tap + Start
+              </button>
+            </div>
+
+            <div class="command-box">
+              <code id="hero-cmd-code">corridor up</code>
+              <button type="button" class="btn btn-subtle btn-sm" id="hero-cmd-copy">Copy</button>
+            </div>
+
+            <p class="plain-english-note">
+              No JSON or TOML files to touch. <code>corridor up</code> creates a safe project folder, connects installed desktop AI apps automatically, and launches your local Permissions Dashboard.
+            </p>
+
+            <div class="quick-guarantees">
+              <div class="guarantee-item">
+                <span class="check-icon" aria-hidden="true">✓</span>
+                <span><strong>Asks first by default:</strong> AI inspects only what you allow and pauses before clicking, typing, or changing files.</span>
+              </div>
+              <div class="guarantee-item">
+                <span class="check-icon" aria-hidden="true">✓</span>
+                <span><strong>Time-boxed switches:</strong> Folder permissions expire automatically after 1 hour, 24 hours, or 7 days (never forever).</span>
+              </div>
+              <div class="guarantee-item">
+                <span class="check-icon" aria-hidden="true">✓</span>
+                <span><strong>Two-Drawer safety:</strong> AI assistants can save harmless opt-in setup notes (like test commands) but can never turn permissions on themselves.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4-Step SideTab 2.0 Style Beginner Walkthrough -->
+      <section class="section-block" id="interactive-tour-section">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <h2 class="section-title">Understand Corridor in 10 Seconds</h2>
+              <p class="section-subtitle">Click each step to see when to use it, what happens behind the scenes, and copy the exact command.</p>
+            </div>
+            <span class="badge-pill">Beginner Friendly</span>
+          </div>
+
+          <div class="tour-layout">
+            <div class="tour-steps-list" id="tour-steps-grid" role="tablist" aria-label="4-step beginner tour">
+              <button type="button" class="tour-step-card is-selected" data-step="0" role="tab" aria-selected="true">
+                <span class="step-num">1</span>
+                <span class="step-body">
+                  <strong class="step-title">Run <code>corridor up</code> once</strong>
+                  <span class="step-caption">Connects your installed AI apps automatically</span>
+                </span>
+              </button>
+              <button type="button" class="tour-step-card" data-step="1" role="tab" aria-selected="false">
+                <span class="step-num">2</span>
+                <span class="step-body">
+                  <strong class="step-title">Flip Folder Switches in One Dashboard</strong>
+                  <span class="step-caption">Choose <code>~/Projects/my-app</code> &amp; expiry timer</span>
+                </span>
+              </button>
+              <button type="button" class="tour-step-card" data-step="2" role="tab" aria-selected="false">
+                <span class="step-num">3</span>
+                <span class="step-body">
+                  <strong class="step-title">Review "Needs You" Requests</strong>
+                  <span class="step-caption">Allow Once, Allow 24h, or Deny in plain English</span>
+                </span>
+              </button>
+              <button type="button" class="tour-step-card" data-step="3" role="tab" aria-selected="false">
+                <span class="step-num">4</span>
+                <span class="step-body">
+                  <strong class="step-title">Review the Sealed Audit Trail</strong>
+                  <span class="step-caption">See each request and your decision, in order</span>
+                </span>
+              </button>
+            </div>
+
+            <div class="tour-detail-card panel-card" aria-live="polite">
+              <div class="tour-detail-top">
+                <div>
+                  <span class="badge-pill" id="tour-detail-badge">Step 1 of 4 · One-Command Start</span>
+                  <h3 class="tour-detail-heading" id="tour-detail-title">Run corridor up in Terminal</h3>
+                </div>
+                <button type="button" class="btn btn-secondary btn-sm" id="tour-open-view-btn">
+                  Open in Dashboard ->
+                </button>
+              </div>
+
+              <div class="tour-explain-grid">
+                <div class="explain-box">
+                  <span class="explain-label">When to use</span>
+                  <p id="tour-when">Right after installing the Mac app or CLI, whenever you want your installed AI tools ready without editing configuration files.</p>
+                </div>
+                <div class="explain-box">
+                  <span class="explain-label">What happens</span>
+                  <p id="tour-what">Corridor backs up your existing AI app settings, adds Corridor safely, creates a 24-hour workspace rule for ~/Projects/my-app, and launches your local Permissions Dashboard.</p>
+                </div>
+              </div>
+
+              <div class="tour-code-bar">
+                <code id="tour-snippet">corridor up</code>
+                <button type="button" class="btn btn-primary btn-sm" id="tour-copy-btn">1-Click Copy</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SHA-256 Release Artifacts + Optional Power-User Drawer -->
+      <section class="section-block" id="demo-and-checksums">
+        <div class="container">
+          <div class="panel-card">
+            <h2 class="card-title">Verified Release Checksums (SHA-256)</h2>
+            <p class="card-sub">Verify downloads in Terminal with <code>shasum -a 256 &lt;file&gt;</code>.</p>
+            <div class="table-scroll">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Release Package</th>
+                    <th>SHA-256 Digest</th>
+                    <th>Copy</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>
+                      <a href="https://corridor.laconiq.ai/releases/LaconIQ-Corridor-1.3.1.dmg" download>LaconIQ-Corridor-1.3.1.dmg</a>
+                      <span class="row-sub">macOS disk image (v1.3.1 · arm64 + x86_64)</span>
+                    </td>
+                    <td><code class="hash-code" id="dmg-sha-display">021b9ddb0f79c67ff95f60d20ee242b0ca0f578d15db53ab5cc304285e062a11</code></td>
+                    <td><button type="button" class="btn btn-subtle btn-xs" id="dmg-sha-copy" data-copy-text="021b9ddb0f79c67ff95f60d20ee242b0ca0f578d15db53ab5cc304285e062a11">Copy</button></td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <a href="https://corridor.laconiq.ai/releases/laconiq-corridor-1.3.1-macos-universal.tar.gz" download>laconiq-corridor-1.3.1-macos-universal.tar.gz</a>
+                      <span class="row-sub">Universal CLI + Dashboard Archive (arm64 + x86_64)</span>
+                    </td>
+                    <td><code class="hash-code" id="tar-sha-display">851d4e2035ba3b7b33ff613c432a4338e99b0664a554c20313e5ec92641bf9cc</code></td>
+                    <td><button type="button" class="btn btn-subtle btn-xs" id="tar-sha-copy" data-copy-text="851d4e2035ba3b7b33ff613c432a4338e99b0664a554c20313e5ec92641bf9cc">Copy</button></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <details class="advanced-drawer" id="advanced-config-drawer">
+              <summary class="advanced-summary">
+                <span>Advanced: Manual Client Snippet Generator</span>
+                <span class="summary-hint">Optional (<code>corridor up</code> handles this automatically)</span>
+              </summary>
+              <div class="advanced-body">
+                <p class="drawer-note">
+                  Corridor v1.3 expands <code>~/</code> home paths automatically in JSON, TOML, and CLI flags. Desktop apps need only <code>corridor up</code>.
+                </p>
+                <div class="form-grid-2">
+                  <label class="field-label">
+                    <span>AI Client</span>
+                    <select id="cfg-client" class="input-control">
+                      <option value="claude-desktop">Claude Desktop</option>
+                      <option value="claude-code">Claude Code CLI</option>
+                      <option value="cursor">Cursor</option>
+                      <option value="codex">OpenAI Codex</option>
+                      <option value="gemini-cli">Gemini CLI</option>
+                      <option value="antigravity">Antigravity</option>
+                    </select>
+                  </label>
+                  <label class="field-label">
+                    <span>Safety Profile</span>
+                    <select id="cfg-profile" class="input-control">
+                      <option value="commander">Commander (Folder Workspace + Gated Actions)</option>
+                      <option value="accessibility">Inspector (17 Desktop UI Tools Only)</option>
+                    </select>
+                  </label>
+                  <label class="field-label">
+                    <span>Workspace Folder (<code>~/</code> expanded)</span>
+                    <input type="text" id="cfg-workspace" class="input-control" value="~/Projects/my-app" spellcheck="false" />
+                  </label>
+                </div>
+                <div class="snippet-meta-bar">
+                  <span id="cfg-target-file">Client target: Claude Desktop</span>
+                  <div>
+                    <span class="badge-pill" id="cfg-format-badge">JSON</span>
+                    <button type="button" class="btn btn-subtle btn-xs" id="cfg-copy-btn">Copy Snippet</button>
+                  </div>
+                </div>
+                <pre class="code-pre"><code id="cfg-output"></code></pre>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- Searchable 34-Tool Plain-English Catalog -->
+      <section class="section-block" id="tool-catalog-section">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <h2 class="section-title">All 34 Tools Explained Simply</h2>
+              <p class="section-subtitle">31 canonical desktop &amp; workspace tools plus 3 opt-in v1.3 Setup Memory tools.</p>
+            </div>
+            <span class="badge-pill" id="tool-count-summary">Showing 34 of 34 tools</span>
+          </div>
+
+          <div class="catalog-toolbar panel-card">
+            <div class="search-input-wrap">
+              <input type="search" id="tool-search-input" class="input-control" placeholder="Search tools in plain English (e.g. click, screenshot, read file, pytest, memory)..." aria-label="Search tools" />
+            </div>
+            <div class="filter-pills" id="tool-group-filters" role="group" aria-label="Tool category filter">
+              <button type="button" class="filter-pill is-active" data-tool-filter="All">All (34)</button>
+              <button type="button" class="filter-pill" data-tool-filter="Screen & Apps">Screen &amp; Apps</button>
+              <button type="button" class="filter-pill" data-tool-filter="Workspace Files">Workspace Files</button>
+              <button type="button" class="filter-pill" data-tool-filter="Terminal & Clipboard">Terminal &amp; Clipboard</button>
+              <button type="button" class="filter-pill" data-tool-filter="Setup Memory">Setup Memory (v1.3)</button>
+            </div>
+          </div>
+
+          <div class="tools-grid" id="tools-catalog-grid"></div>
+        </div>
+      </section>
+    </div>
+
+    <!-- VIEW 2: UNIFIED ONE-SCREEN PERMISSIONS DASHBOARD (CALM v5) -->
+    <div id="view-dashboard" class="portal-view">
+      <div class="dashboard-shell">
+        <aside class="calm-rail" aria-label="Dashboard sections">
+          <div class="rail-section-label">Control Center</div>
+          <nav class="rail-nav" id="dashboard-rail-nav">
+            <button type="button" class="rail-btn is-active" data-dash-pane="needs-you">
+              <span>Needs You</span>
+              <span class="badge-pill badge-needs" id="rail-needs-badge">2</span>
+            </button>
+            <button type="button" class="rail-btn" data-dash-pane="permissions">
+              <span>Folders &amp; Permissions</span>
+              <span class="badge-pill badge-ok" id="rail-grants-badge">1</span>
+            </button>
+            <button type="button" class="rail-btn" data-dash-pane="apps">
+              <span>Connected AI Apps</span>
+              <span class="badge-pill">6</span>
+            </button>
+            <button type="button" class="rail-btn" data-dash-pane="memory">
+              <span>Workspace Memory</span>
+              <span class="badge-pill" id="rail-memory-badge">2</span>
+            </button>
+            <button type="button" class="rail-btn" data-dash-pane="audit">
+              <span>Sealed Audit Trail</span>
+              <span class="badge-pill badge-ok" id="rail-audit-badge">SHA-256</span>
+            </button>
+          </nav>
+
+          <div class="rail-kill-box">
+            <button type="button" class="btn btn-danger btn-sm" style="width:100%;" id="emergency-revoke-all-btn">
+              Emergency Revoke All
+            </button>
+          </div>
+        </aside>
+
+        <section class="dashboard-workspace">
+          <!-- Pane 1: Needs You -->
+          <div class="dash-pane is-active" id="pane-needs-you">
+            <div class="pane-header">
+              <div>
+                <h2 class="pane-title">Needs You</h2>
+                <p class="pane-sub">Human-only approval queue (auto-syncs every 2.5s when connected). When Needs You is empty, you are all caught up.</p>
+              </div>
+              <span class="badge-pill" id="needs-you-status-pill">2 pending decisions</span>
+            </div>
+
+            <div class="master-detail-grid">
+              <div class="queue-list" id="needs-you-list"></div>
+              <div class="panel-card" id="needs-you-detail"></div>
+            </div>
+          </div>
+
+          <!-- Pane 2: Folders & Permissions -->
+          <div class="dash-pane" id="pane-permissions">
+            <div class="pane-header">
+              <div>
+                <h2 class="pane-title">Folders &amp; Time-Boxed Permissions (Drawer A)</h2>
+                <p class="pane-sub">Sealed with your Mac's HMAC-SHA256 key under POSIX flock. AI assistants can never create, extend, or edit these rules.</p>
+              </div>
+            </div>
+
+            <div class="panel-card" style="margin-bottom:16px;">
+              <h3 class="card-title">Add or Update Folder Rule</h3>
+              <p class="card-sub">Every permission automatically expires; permanent "forever" rules are blocked by design.</p>
+              <div class="form-grid-2">
+                <label class="field-label">
+                  <span>Project Folder Path</span>
+                  <input type="text" id="grant-folder-input" class="input-control" value="~/Projects/my-app" spellcheck="false" />
+                </label>
+                <label class="field-label">
+                  <span>Auto-Expire Timer</span>
+                  <select id="grant-ttl-select" class="input-control">
+                    <option value="3600">1 Hour (Quick Task)</option>
+                    <option value="86400" selected>24 Hours (Recommended Workday)</option>
+                    <option value="604800">7 Days (Maximum Allowed)</option>
+                  </select>
+                </label>
+              </div>
+
+              <div class="perm-switches-grid">
+                <label class="switch-card">
+                  <span><strong>Read &amp; Search Files</strong><span class="row-sub">workspace_root</span></span>
+                  <input type="checkbox" id="sw-read" checked />
+                </label>
+                <label class="switch-card">
+                  <span><strong>Write &amp; Edit Files</strong><span class="row-sub">scoped_writes</span></span>
+                  <input type="checkbox" id="sw-write" />
+                </label>
+                <label class="switch-card">
+                  <span><strong>Run Safe Test Commands</strong><span class="row-sub">command_prefix (pytest / swift test)</span></span>
+                  <input type="checkbox" id="sw-cmd" />
+                </label>
+                <label class="switch-card">
+                  <span><strong>Clipboard Plain Text</strong><span class="row-sub">clipboard</span></span>
+                  <input type="checkbox" id="sw-clip" />
+                </label>
+              </div>
+
+              <div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap;">
+                <button type="button" class="btn btn-primary" id="save-folder-grants-btn">Save Signed Permission Rule</button>
+              </div>
+            </div>
+
+            <div class="panel-card">
+              <h3 class="card-title">Active Signed Grants</h3>
+              <div class="table-scroll">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>Capability</th>
+                      <th>Folder / Scope</th>
+                      <th>Issued By</th>
+                      <th>Expires</th>
+                      <th>HMAC Seal</th>
+                      <th>Action</th>
+                    </tr>
+                  </thead>
+                  <tbody id="grants-table-body"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pane 3: Connected AI Apps -->
+          <div class="dash-pane" id="pane-apps">
+            <div class="pane-header">
+              <div>
+                <h2 class="pane-title">Connected AI Apps</h2>
+                <p class="pane-sub">Run <code>corridor up</code> once to back up and connect all detected desktop AI apps automatically.</p>
+              </div>
+              <button type="button" class="btn btn-primary btn-sm" id="copy-corridor-up-apps">Copy "corridor up"</button>
+            </div>
+            <div class="apps-grid" id="connected-apps-grid"></div>
+          </div>
+
+          <!-- Pane 4: Workspace Memory -->
+          <div class="dash-pane" id="pane-memory">
+            <div class="pane-header">
+              <div>
+                <h2 class="pane-title">Workspace Setup Memory (Drawer B · Non-Authoritative)</h2>
+                <p class="pane-sub">Opt-in sticky notes so AI remembers harmless setup facts (like your Python path or test command) without ever touching permissions or secrets (KEY-1 protected).</p>
+              </div>
+            </div>
+            <div class="guard-alert" id="memory-corrupt-banner" role="alert" hidden></div>
+
+            <div class="panel-card" style="margin-bottom:16px;">
+              <h3 class="card-title">Add Harmless Setup Note</h3>
+              <div class="form-grid-2">
+                <label class="field-label">
+                  <span>Preference Name (e.g. <code>python_path</code>, <code>test_cmd</code>)</span>
+                  <input type="text" id="mem-key-input" class="input-control" placeholder="test_cmd" spellcheck="false" />
+                </label>
+                <label class="field-label">
+                  <span>Workspace Scope</span>
+                  <input type="text" id="mem-scope-input" class="input-control" value="~/Projects/my-app" spellcheck="false" />
+                </label>
+              </div>
+              <label class="field-label" style="margin-bottom:10px;">
+                <span>Note Value (Passwords, API keys, tokens, and DSNs are automatically refused)</span>
+                <input type="text" id="mem-val-input" class="input-control" placeholder="pytest -q" spellcheck="false" />
+              </label>
+              <button type="button" class="btn btn-primary btn-sm" id="mem-save-btn">Save Setup Note</button>
+              <div class="guard-alert" id="mem-key1-alert" role="alert" hidden></div>
+            </div>
+
+            <div class="panel-card">
+              <h3 class="card-title">Saved Setup Sticky Notes</h3>
+              <div class="table-scroll">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>Key</th>
+                      <th>Value</th>
+                      <th>Workspace</th>
+                      <th>Authority</th>
+                      <th>Action</th>
+                    </tr>
+                  </thead>
+                  <tbody id="memory-table-body"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pane 5: Sealed Audit Trail -->
+          <div class="dash-pane" id="pane-audit">
+            <div class="pane-header">
+              <div>
+                <h2 class="pane-title">SHA-256 Hash-Chained Audit Trail</h2>
+                <p class="pane-sub">Every permission check, approval, denial, and workspace action is verified genesis-to-tip against 18-field SHA-256 digests.</p>
+              </div>
+              <button type="button" class="btn btn-secondary btn-sm" id="export-audit-btn">Export Audit JSON</button>
+            </div>
+            <div class="guard-alert" id="audit-tamper-banner" role="alert" hidden></div>
+            <div class="panel-card">
+              <div class="table-scroll">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>Seq</th>
+                      <th>Event</th>
+                      <th>Detail</th>
+                      <th>Chain Digest</th>
+                    </tr>
+                  </thead>
+                  <tbody id="audit-table-body"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <div class="modal-backdrop" id="cmd-modal-backdrop" hidden>
+    <div class="cmd-modal" role="dialog" aria-modal="true" aria-label="Quick jump palette">
+      <input type="search" id="cmd-modal-input" class="cmd-input" placeholder="Jump to Needs You, Permissions, Memory, Audit Trail, or copy corridor up..." />
+      <div class="cmd-results" id="cmd-modal-results"></div>
+    </div>
+  </div>
+
+  <div class="toast-banner" id="portal-toast" role="status" aria-live="polite" hidden></div>
+  <script src="scripts/portal.js"></script>
+</body>
+</html>

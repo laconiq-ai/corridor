@@ -1,0 +1,15 @@
+# Secret-scanning config for this repository: the default rules, plus one exception.
+# The two values below are synthetic JWT-shaped strings (header {"alg":"HS256"}, fake
+# subject, fake signature). Tests use them to check that Corridor refuses token-shaped
+# values in workspace memory. They are not credentials.
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Synthetic JWT test vectors"
+condition = "AND"
+paths = [
+  '''^Fixtures/governance/corridor-v1\.3-security-vectors\.json$''',
+  '''^Tests/CorridorTests/V13ZeroConfigAndRemediationTests\.swift$''',
+]
+regexes = ['''^eyJhbGciOiJIUzI1NiJ9\.eyJzdWIiOi[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+$''']

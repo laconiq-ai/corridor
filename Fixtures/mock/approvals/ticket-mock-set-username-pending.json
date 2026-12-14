@@ -1,0 +1,35 @@
+{
+  "action": "set-value",
+  "argumentsDigest": "413985b8dba919cb5d1cf493ebc4f11847cbbdc668dbc1dc9d0bb60e2d61449c",
+  "createdAt": 1796000000,
+  "expiresAt": 4102444800,
+  "locator": {
+    "bundleId": "com.laconiq.mock.settings",
+    "createdAt": 1796000000,
+    "expiresAt": 4102444800,
+    "identifier": "field_username",
+    "isSecure": false,
+    "pathIndices": [
+      0
+    ],
+    "processStartTime": 1730000100,
+    "refId": "@s1:e2",
+    "role": "AXTextField",
+    "rootKind": "window",
+    "targetPid": 1003,
+    "titleHash": "001ae66275de3125",
+    "windowId": "win-1003-1"
+  },
+  "metadata": {
+    "createdAtIso": "2026-11-30T00:53:20Z",
+    "createdPid": "0",
+    "refId": "@s1:e2",
+    "sessionId": "mock-settings",
+    "value": "synthetic-user"
+  },
+  "refId": "@s1:e2",
+  "sessionId": "mock-settings",
+  "status": "pending",
+  "targetDigest": "2f0e030097dbbf3c3d0341ac187a127c0af359f0bc281f5874ce1305cb1d9b36",
+  "ticketId": "mock-set-username-pending"
+}

@@ -1,0 +1,35 @@
+{
+  "action": "set-value",
+  "argumentsDigest": "619a4a629ae1a9f40970713f9f7169ad0c3656ebc78a67754f2632c6eb65f60c",
+  "createdAt": 1796000000,
+  "expiresAt": 4102444800,
+  "locator": {
+    "bundleId": "com.laconiq.mock.editor",
+    "createdAt": 1796000000,
+    "expiresAt": 4102444800,
+    "identifier": "text_editor",
+    "isSecure": false,
+    "pathIndices": [
+      1
+    ],
+    "processStartTime": 1730000000,
+    "refId": "@s1:e5",
+    "role": "AXTextField",
+    "rootKind": "window",
+    "targetPid": 1001,
+    "titleHash": "fc306e761ae809dd",
+    "windowId": "win_1"
+  },
+  "metadata": {
+    "createdAtIso": "2026-11-30T00:53:20Z",
+    "createdPid": "0",
+    "refId": "@s1:e5",
+    "sessionId": "mock-editor",
+    "value": "Synthetic document marker"
+  },
+  "refId": "@s1:e5",
+  "sessionId": "mock-editor",
+  "status": "pending",
+  "targetDigest": "d5e823e9df3de4690f9559c86c1d87762471e7df13d3d7c3282633510cff7672",
+  "ticketId": "mock-set-document-pending"
+}

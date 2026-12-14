@@ -1,0 +1,47 @@
+# Swift Package Manager
+.build/
+.swiftpm/
+Package.resolved
+
+# Xcode
+DerivedData/
+*.xcuserstate
+*.xcscmblueprint
+xcuserdata/
+
+# macOS
+.DS_Store
+
+# Local binaries, release bundles, and debug artifacts
+*.o
+*.d
+*.dSYM/
+/bin/
+/corridor
+/laconiq-corridor
+/dist/
+*.tar.gz
+*.dmg
+*.app/
+
+# Secrets and machine-specific files
+.env
+.env.*
+*.pem
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.provisionprofile
+credentials.json
+secrets.json
+*.local
+*.secret
+id_rsa
+id_ed25519
+
+# Local git worktrees
+.worktrees/
+
+__pycache__/
+*.pyc

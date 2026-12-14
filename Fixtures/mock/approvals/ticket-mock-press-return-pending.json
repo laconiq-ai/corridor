@@ -1,0 +1,34 @@
+{
+  "action": "press",
+  "argumentsDigest": "ce8c7f96da495f2e6fda3ed601d4c2ffc3a7eaa53d731cfe35c124e507a6bdd9",
+  "createdAt": 1796000000,
+  "expiresAt": 4102444800,
+  "locator": {
+    "bundleId": "com.laconiq.mock.editor",
+    "createdAt": 1796000000,
+    "expiresAt": 4102444800,
+    "identifier": "Return",
+    "isSecure": false,
+    "pathIndices": [],
+    "processStartTime": 1730000000,
+    "refId": "@press:1001",
+    "role": "AXApplication",
+    "rootKind": "window",
+    "targetPid": 1001,
+    "titleHash": "2b6654193ff53c149ea5f43cadadf692ed03e9d0f115c1840d85738c4882bf78",
+    "windowId": "win_1"
+  },
+  "metadata": {
+    "app": "MockEditor",
+    "combo": "Return",
+    "createdAtIso": "2026-11-30T00:53:20Z",
+    "createdPid": "0",
+    "sessionId": "mock-editor",
+    "windowId": "win_1"
+  },
+  "refId": "@press:1001",
+  "sessionId": "mock-editor",
+  "status": "pending",
+  "targetDigest": "f00416d99ccf504f962511e19395e16432be68bfbdca23a4053c173e4c0c53a1",
+  "ticketId": "mock-press-return-pending"
+}

@@ -1,0 +1,50 @@
+{
+  "command" : "snapshot",
+  "data" : {
+    "app" : "MockSettings",
+    "element_count" : 2,
+    "pid" : 1003,
+    "snapshot_id" : "s1",
+    "tree" : {
+      "actions" : [
+
+      ],
+      "bounds" : {
+        "height" : 450,
+        "width" : 600,
+        "x" : 200,
+        "y" : 200
+      },
+      "children" : [
+        {
+          "actions" : [
+
+          ],
+          "bounds" : {
+            "height" : 30,
+            "width" : 250,
+            "x" : 210,
+            "y" : 220
+          },
+          "children" : [
+
+          ],
+          "identifier" : "field_username",
+          "is_enabled" : true,
+          "is_focused" : false,
+          "ref_id" : "@s1:e2",
+          "role" : "AXTextField",
+          "title" : "Username",
+          "value" : "admin"
+        }
+      ],
+      "identifier" : "settings_root",
+      "is_enabled" : true,
+      "is_focused" : false,
+      "ref_id" : "@s1:e1",
+      "role" : "AXWindow",
+      "title" : "MockSettings — Preferences"
+    }
+  },
+  "ok" : true
+}

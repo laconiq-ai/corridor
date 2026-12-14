@@ -1,0 +1,131 @@
+{
+  "command" : "snapshot",
+  "data" : {
+    "app" : "MockEditor",
+    "element_count" : 6,
+    "pid" : 1001,
+    "snapshot_id" : "s1",
+    "tree" : {
+      "actions" : [
+
+      ],
+      "bounds" : {
+        "height" : 768,
+        "width" : 1024,
+        "x" : 0,
+        "y" : 0
+      },
+      "children" : [
+        {
+          "actions" : [
+
+          ],
+          "bounds" : {
+            "height" : 50,
+            "width" : 1024,
+            "x" : 0,
+            "y" : 0
+          },
+          "children" : [
+            {
+              "actions" : [
+                "AXPress"
+              ],
+              "bounds" : {
+                "height" : 30,
+                "width" : 80,
+                "x" : 10,
+                "y" : 10
+              },
+              "children" : [
+
+              ],
+              "identifier" : "btn_save",
+              "is_enabled" : true,
+              "is_focused" : false,
+              "ref_id" : "@s1:e3",
+              "role" : "AXButton",
+              "title" : "Save"
+            },
+            {
+              "actions" : [
+                "AXPress"
+              ],
+              "bounds" : {
+                "height" : 30,
+                "width" : 80,
+                "x" : 100,
+                "y" : 10
+              },
+              "children" : [
+
+              ],
+              "identifier" : "btn_submit",
+              "is_enabled" : true,
+              "is_focused" : false,
+              "ref_id" : "@s1:e4",
+              "role" : "AXButton",
+              "title" : "Submit"
+            }
+          ],
+          "identifier" : "toolbar_main",
+          "is_enabled" : true,
+          "is_focused" : false,
+          "ref_id" : "@s1:e2",
+          "role" : "AXToolbar",
+          "title" : "Toolbar"
+        },
+        {
+          "actions" : [
+
+          ],
+          "bounds" : {
+            "height" : 500,
+            "width" : 1000,
+            "x" : 10,
+            "y" : 60
+          },
+          "children" : [
+
+          ],
+          "identifier" : "text_editor",
+          "is_enabled" : true,
+          "is_focused" : false,
+          "ref_id" : "@s1:e5",
+          "role" : "AXTextField",
+          "title" : "Document Area",
+          "value" : "Hello, LaconIQ!"
+        },
+        {
+          "actions" : [
+
+          ],
+          "bounds" : {
+            "height" : 30,
+            "width" : 300,
+            "x" : 10,
+            "y" : 580
+          },
+          "children" : [
+
+          ],
+          "identifier" : "field_password",
+          "is_enabled" : true,
+          "is_focused" : false,
+          "ref_id" : "@s1:e6",
+          "role" : "AXTextField",
+          "subrole" : "AXSecureTextField",
+          "title" : "Password",
+          "value" : "[PROTECTED_SECURE_FIELD]"
+        }
+      ],
+      "identifier" : "editor_window_root",
+      "is_enabled" : true,
+      "is_focused" : false,
+      "ref_id" : "@s1:e1",
+      "role" : "AXWindow",
+      "title" : "MockEditor — Untitled.txt"
+    }
+  },
+  "ok" : true
+}

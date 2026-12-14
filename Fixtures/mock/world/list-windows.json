@@ -1,0 +1,50 @@
+{
+  "command" : "list-windows",
+  "data" : {
+    "windows" : [
+      {
+        "appName" : "MockEditor",
+        "bounds" : {
+          "height" : 768,
+          "width" : 1024,
+          "x" : 0,
+          "y" : 0
+        },
+        "id" : "win_1",
+        "isAccessible" : true,
+        "isFocused" : true,
+        "pid" : 1001,
+        "title" : "MockEditor — Untitled.txt"
+      },
+      {
+        "appName" : "MockTerminal",
+        "bounds" : {
+          "height" : 600,
+          "width" : 800,
+          "x" : 100,
+          "y" : 100
+        },
+        "id" : "win-1002-1",
+        "isAccessible" : true,
+        "isFocused" : false,
+        "pid" : 1002,
+        "title" : "MockTerminal — zsh"
+      },
+      {
+        "appName" : "MockSettings",
+        "bounds" : {
+          "height" : 450,
+          "width" : 600,
+          "x" : 200,
+          "y" : 200
+        },
+        "id" : "win-1003-1",
+        "isAccessible" : true,
+        "isFocused" : false,
+        "pid" : 1003,
+        "title" : "MockSettings — Preferences"
+      }
+    ]
+  },
+  "ok" : true
+}

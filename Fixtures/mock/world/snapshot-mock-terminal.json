@@ -1,0 +1,70 @@
+{
+  "command" : "snapshot",
+  "data" : {
+    "app" : "MockTerminal",
+    "element_count" : 3,
+    "pid" : 1002,
+    "snapshot_id" : "s1",
+    "tree" : {
+      "actions" : [
+
+      ],
+      "bounds" : {
+        "height" : 600,
+        "width" : 800,
+        "x" : 100,
+        "y" : 100
+      },
+      "children" : [
+        {
+          "actions" : [
+
+          ],
+          "bounds" : {
+            "height" : 20,
+            "width" : 200,
+            "x" : 110,
+            "y" : 110
+          },
+          "children" : [
+
+          ],
+          "identifier" : "lbl_prompt",
+          "is_enabled" : true,
+          "is_focused" : false,
+          "ref_id" : "@s1:e2",
+          "role" : "AXStaticText",
+          "title" : "user@laconiq-mac ~ % "
+        },
+        {
+          "actions" : [
+            "AXPress"
+          ],
+          "bounds" : {
+            "height" : 30,
+            "width" : 680,
+            "x" : 110,
+            "y" : 135
+          },
+          "children" : [
+
+          ],
+          "identifier" : "term_input",
+          "is_enabled" : true,
+          "is_focused" : false,
+          "ref_id" : "@s1:e3",
+          "role" : "AXTextField",
+          "title" : "Command Input",
+          "value" : ""
+        }
+      ],
+      "identifier" : "term_group",
+      "is_enabled" : true,
+      "is_focused" : false,
+      "ref_id" : "@s1:e1",
+      "role" : "AXGroup",
+      "title" : "TerminalView"
+    }
+  },
+  "ok" : true
+}

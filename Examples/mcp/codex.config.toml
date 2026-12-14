@@ -1,0 +1,5 @@
+# Sample Codex config for LaconIQ Corridor.
+# Server name laconiq-corridor. Command laconiq-corridor, argument mcp.
+[mcp_servers."laconiq-corridor"]
+command = "laconiq-corridor"
+args = ["mcp"]

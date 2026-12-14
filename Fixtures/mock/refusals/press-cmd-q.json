@@ -1,0 +1,9 @@
+{
+  "code" : "DESTRUCTIVE_SHORTCUT_BLOCKED",
+  "error" : "Shortcut 'cmd+q' stays blocked. Next: choose a shortcut that does not quit, close, or force-quit, then retry.",
+  "error_code" : "DESTRUCTIVE_SHORTCUT_BLOCKED",
+  "exit_code" : 1,
+  "exitCode" : 1,
+  "message" : "Shortcut 'cmd+q' stays blocked. Next: choose a shortcut that does not quit, close, or force-quit, then retry.",
+  "ok" : false
+}

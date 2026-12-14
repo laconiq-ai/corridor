@@ -1,0 +1,242 @@
+{
+  "approvalPreimageVectors": [
+    {
+      "action": "fs_write",
+      "argumentsDigest": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "deviceId": "dev_mac_studio_1",
+      "expectedPreimage": "laconiq-approval-v1|dev_mac_studio_1|8f14e45f-ceea-467a-a8f7-123456789abc|fs_write|aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa|bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb|1765086400|0123456789abcdef0123456789abcdef",
+      "expiresAt": 1765086400.9,
+      "nonceHex": "0123456789abcdef0123456789abcdef",
+      "targetDigest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "ticketId": "8f14e45f-ceea-467a-a8f7-123456789abc"
+    }
+  ],
+  "auditChainVectors": {
+    "events": [
+      {
+        "action": "read",
+        "agentId": "operator",
+        "argumentsDigest": null,
+        "conversationId": "operator_session",
+        "correlationId": "corr-0001",
+        "errorCode": null,
+        "eventHash": "8478682741ef98ebfd79014d029cd7b5b7f4dd9ced09d64466e298bed6f0927a",
+        "eventId": "00000000-0000-4000-8000-000000000001",
+        "eventType": "tool.completed",
+        "outcome": "ok",
+        "previousEventHash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "runId": "0",
+        "sequenceNumber": 0,
+        "spaceId": "operator_space",
+        "targetDigest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tenantId": "system_operator",
+        "timestamp": 1765000000.0,
+        "timestampIso": "2025-12-06T06:13:20Z",
+        "toolName": "fs_read",
+        "turnId": "0"
+      },
+      {
+        "action": "write",
+        "agentId": "operator",
+        "argumentsDigest": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "conversationId": "operator_session",
+        "correlationId": "corr-0002",
+        "errorCode": "ERR_APPROVAL_REQUIRED",
+        "eventHash": "b1865185d2bdeadf9ae375c6b13910421f2dc397e7309ba6690b4b5b33f6ce0f",
+        "eventId": "00000000-0000-4000-8000-000000000002",
+        "eventType": "tool.requested",
+        "outcome": "approval_required",
+        "previousEventHash": "8478682741ef98ebfd79014d029cd7b5b7f4dd9ced09d64466e298bed6f0927a",
+        "runId": "0",
+        "sequenceNumber": 1,
+        "spaceId": "operator_space",
+        "targetDigest": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+        "tenantId": "system_operator",
+        "timestamp": 1765000005.0,
+        "timestampIso": "2025-12-06T06:13:25Z",
+        "toolName": "fs_write",
+        "turnId": "1"
+      }
+    ],
+    "genesisHash": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "description": "Canonical cross-language golden security vectors shared by Swift LaconiqCore, Python local_dashboard_api, and Portal WebCrypto JS.",
+  "hmacLedger": {
+    "expectedLedgerHmacSha256": "8332ec65937f53f2ea14d7dd76d3bb01da800c3b5c8d60f6ff6daf5f4601083b",
+    "grants": [
+      {
+        "allowedArgPrefix": [],
+        "canonicalSigningString": "corridor.grant.v1|grt_0102030405060708090a|workspace_root|/opt/workspace/demo-app||human_cli|1765000000.000000|1765086400.000000|none",
+        "createdAt": 1765000000.0,
+        "expiresAt": 1765086400.0,
+        "grantId": "grt_0102030405060708090a",
+        "issuedBy": "human_cli",
+        "recordHmacSha256": "25cd79737c946f2e4882230971e35f98ad5678d8c0c18281819e58559f65d65c",
+        "revokedAt": null,
+        "scope": "workspace_root",
+        "target": "/opt/workspace/demo-app"
+      },
+      {
+        "allowedArgPrefix": [
+          "-m",
+          "unittest"
+        ],
+        "canonicalSigningString": "corridor.grant.v1|grt_0b0c0d0e0f1011121314|command_prefix|python3|-m\u001funittest|loopback_dashboard_csrf|1765000120.500000|1765086520.500000|1765003600.250000",
+        "createdAt": 1765000120.5,
+        "expiresAt": 1765086520.5,
+        "grantId": "grt_0b0c0d0e0f1011121314",
+        "issuedBy": "loopback_dashboard_csrf",
+        "recordHmacSha256": "1f56e9dfc6a22344f3873f5a622f79aee69ba2de7f171d9bec415e15ccc54cb8",
+        "revokedAt": 1765003600.25,
+        "scope": "command_prefix",
+        "target": "python3"
+      }
+    ],
+    "keyHex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f"
+  },
+  "interpreterPolicy": [
+    {
+      "allowedArgPrefix": [],
+      "expectAllowed": false,
+      "expectedError": "ERR_INTERPRETER_WILDCARD_FORBIDDEN",
+      "isInterpreter": true,
+      "target": "python3"
+    },
+    {
+      "allowedArgPrefix": [
+        "-c"
+      ],
+      "expectAllowed": false,
+      "expectedError": "ERR_INTERPRETER_WILDCARD_FORBIDDEN",
+      "isInterpreter": true,
+      "target": "/usr/bin/python3.11"
+    },
+    {
+      "allowedArgPrefix": [
+        "-e"
+      ],
+      "expectAllowed": false,
+      "expectedError": "ERR_INTERPRETER_WILDCARD_FORBIDDEN",
+      "isInterpreter": true,
+      "target": "node"
+    },
+    {
+      "allowedArgPrefix": [
+        "--command"
+      ],
+      "expectAllowed": false,
+      "expectedError": "ERR_INTERPRETER_WILDCARD_FORBIDDEN",
+      "isInterpreter": true,
+      "target": "/bin/zsh"
+    },
+    {
+      "allowedArgPrefix": [],
+      "expectAllowed": false,
+      "expectedError": "ERR_INTERPRETER_WILDCARD_FORBIDDEN",
+      "isInterpreter": true,
+      "target": "env"
+    },
+    {
+      "allowedArgPrefix": [],
+      "expectAllowed": false,
+      "expectedError": "ERR_INTERPRETER_WILDCARD_FORBIDDEN",
+      "isInterpreter": true,
+      "target": "*"
+    },
+    {
+      "allowedArgPrefix": [
+        "-m"
+      ],
+      "expectAllowed": true,
+      "expectedError": null,
+      "isInterpreter": true,
+      "target": "python3"
+    },
+    {
+      "allowedArgPrefix": [
+        "test"
+      ],
+      "expectAllowed": true,
+      "expectedError": null,
+      "isInterpreter": true,
+      "target": "swift"
+    },
+    {
+      "allowedArgPrefix": [],
+      "expectAllowed": true,
+      "expectedError": null,
+      "isInterpreter": false,
+      "target": "pytest"
+    },
+    {
+      "allowedArgPrefix": [],
+      "expectAllowed": true,
+      "expectedError": null,
+      "isInterpreter": false,
+      "target": "/opt/homebrew/bin/rg"
+    }
+  ],
+  "key1MemoryVectors": [
+    {
+      "expectAllowed": true,
+      "expectedError": null,
+      "key": "python_path",
+      "value": "/opt/homebrew/bin/python3"
+    },
+    {
+      "expectAllowed": true,
+      "expectedError": null,
+      "key": "test_cmd",
+      "value": "pytest -q tests/unit"
+    },
+    {
+      "expectAllowed": false,
+      "expectedError": "ERR_MEMORY_SECRET_REJECTED",
+      "key": "api_secret",
+      "value": "benign_value"
+    },
+    {
+      "expectAllowed": false,
+      "expectedError": "ERR_MEMORY_SECRET_REJECTED",
+      "key": "database_url",
+      "value": "sqlite:///local.db"
+    },
+    {
+      "expectAllowed": false,
+      "expectedError": "ERR_MEMORY_SECRET_REJECTED",
+      "key": "auth_cookie",
+      "value": "session_ok"
+    },
+    {
+      "expectAllowed": false,
+      "expectedError": "ERR_MEMORY_SECRET_REJECTED",
+      "key": "pem_note",
+      "value": "-----BEGIN PRIVATE KEY----- synthetic_vector_only"
+    },
+    {
+      "expectAllowed": false,
+      "expectedError": "ERR_MEMORY_SECRET_REJECTED",
+      "key": "dsn_note",
+      "value": "postgres://appuser@db.internal:5432/corridor"
+    },
+    {
+      "expectAllowed": false,
+      "expectedError": "ERR_MEMORY_SECRET_REJECTED",
+      "key": "hdr_note",
+      "value": "Authorization: Bearer synthetic_vector_token_value"
+    },
+    {
+      "expectAllowed": false,
+      "expectedError": "ERR_MEMORY_SECRET_REJECTED",
+      "key": "sess_note",
+      "value": "lcq_sess_0123456789abcdef0123456789"
+    },
+    {
+      "expectAllowed": false,
+      "expectedError": "ERR_MEMORY_SECRET_REJECTED",
+      "key": "jwt_note",
+      "value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ2ZWN0b3IifQ.c2lnbmF0dXJlX3ZlY3Rvcl8xMjM0NTY"
+    }
+  ],
+  "schemaVersion": "corridor.security-vectors.v1"
+}

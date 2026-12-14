@@ -1,0 +1,9 @@
+<svg width="720" height="220" viewBox="0 0 720 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="LaconIQ">
+  <title>LaconIQ</title>
+  <g transform="translate(30,30) scale(0.625)">
+    <rect x="40" y="40" width="176" height="176" rx="30" fill="none" stroke="#7F77DD" stroke-width="15"/>
+    <rect x="80" y="80" width="96" height="96" rx="18" fill="none" stroke="#534AB7" stroke-width="15"/>
+    <rect x="108" y="108" width="40" height="40" rx="10" fill="#3C3489"/>
+  </g>
+  <text x="212" y="142" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="96" font-weight="500" letter-spacing="-2" fill="#1A1A2E">Lacon<tspan fill="#534AB7">IQ</tspan></text>
+</svg>

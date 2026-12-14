@@ -1,0 +1,29 @@
+{
+  "command" : "list-apps",
+  "data" : {
+    "apps" : [
+      {
+        "bundleId" : "com.laconiq.mock.editor",
+        "isActive" : true,
+        "isHidden" : false,
+        "name" : "MockEditor",
+        "pid" : 1001
+      },
+      {
+        "bundleId" : "com.laconiq.mock.terminal",
+        "isActive" : true,
+        "isHidden" : false,
+        "name" : "MockTerminal",
+        "pid" : 1002
+      },
+      {
+        "bundleId" : "com.laconiq.mock.settings",
+        "isActive" : true,
+        "isHidden" : false,
+        "name" : "MockSettings",
+        "pid" : 1003
+      }
+    ]
+  },
+  "ok" : true
+}

@@ -1,0 +1,36 @@
+{
+  "action": "type",
+  "argumentsDigest": "ca2a6e9e34f65a69acd782c0abf513a56eddc3bb21b24d7bc09575931c33293b",
+  "createdAt": 1796000000,
+  "expiresAt": 4102444800,
+  "locator": {
+    "bundleId": "com.laconiq.mock.terminal",
+    "createdAt": 1796000000,
+    "expiresAt": 4102444800,
+    "identifier": "term_input",
+    "isSecure": false,
+    "pathIndices": [
+      1
+    ],
+    "processStartTime": 1730000050,
+    "refId": "@s1:e3",
+    "role": "AXTextField",
+    "rootKind": "window",
+    "targetPid": 1002,
+    "titleHash": "e53feeb5f6959ab4",
+    "windowId": "win-1002-1"
+  },
+  "metadata": {
+    "clearExisting": "false",
+    "createdAtIso": "2026-11-30T00:53:20Z",
+    "createdPid": "0",
+    "refId": "@s1:e3",
+    "sessionId": "mock-terminal",
+    "text": "echo synthetic"
+  },
+  "refId": "@s1:e3",
+  "sessionId": "mock-terminal",
+  "status": "pending",
+  "targetDigest": "0c6f20d07128827812d8278f071aa0b9a4719a9f028e0f95a1ab983279df8751",
+  "ticketId": "mock-type-terminal-pending"
+}
