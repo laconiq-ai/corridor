@@ -1,0 +1,17 @@
+{
+  "name": "laconiq",
+  "owner": {
+    "name": "LACONIQ LLC",
+    "email": "support@laconiq.ai"
+  },
+  "metadata": {
+    "description": "LaconIQ's plugins. Corridor is a free, local Mac MCP server with your approval on the Mac for every change."
+  },
+  "plugins": [
+    {
+      "name": "laconiq-corridor",
+      "source": "./plugins/laconiq-corridor",
+      "description": "Let Claude use your Mac: screen, files and commands, with your approval on the Mac for every change. Free, local, no account."
+    }
+  ]
+}
