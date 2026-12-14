@@ -1,0 +1,20 @@
+{
+  "name": "laconiq",
+  "interface": {
+    "displayName": "LaconIQ"
+  },
+  "plugins": [
+    {
+      "name": "laconiq-corridor",
+      "source": {
+        "source": "local",
+        "path": "./plugins/laconiq-corridor"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
