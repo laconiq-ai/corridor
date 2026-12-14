@@ -10,5 +10,14 @@
   "homepage": "https://corridor.laconiq.ai",
   "repository": "https://github.com/laconiq-ai/corridor",
   "license": "Apache-2.0",
-  "keywords": ["mac", "macos", "accessibility", "files", "terminal", "approvals", "mcp"]
+  "keywords": [
+    "mac",
+    "macos",
+    "accessibility",
+    "files",
+    "terminal",
+    "approvals",
+    "mcp"
+  ],
+  "icon": ".claude-plugin/icon.png"
 }
