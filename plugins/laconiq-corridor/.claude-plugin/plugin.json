@@ -19,5 +19,9 @@
     "approvals",
     "mcp"
   ],
-  "icon": ".claude-plugin/icon.png"
+  "icon": ".claude-plugin/icon.png",
+  "displayName": "LaconIQ Corridor",
+  "privacyPolicyUrl": "https://corridor.laconiq.ai/privacy",
+  "documentationUrl": "https://github.com/laconiq-ai/corridor#readme",
+  "supportUrl": "https://github.com/laconiq-ai/corridor/issues"
 }
