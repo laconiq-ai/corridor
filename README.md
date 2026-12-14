@@ -42,6 +42,7 @@ Restart your AI app afterward. More help: [install guide](docs/install.md), [AI 
 After steps 1 and 2, these work without `corridor up`:
 
 - **Codex:** `codex plugin marketplace add laconiq-ai/corridor`, then install LaconIQ Corridor from the plugin list.
+- **Claude Code:** `/plugin marketplace add laconiq-ai/corridor`, then `/plugin install laconiq-corridor@laconiq`
 - **Gemini CLI:** `gemini extensions install https://github.com/laconiq-ai/corridor`
 
 <!-- DEMO: assets/demo.gif goes here -->
