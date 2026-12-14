@@ -1,6 +1,6 @@
 {
   "name": "laconiq-corridor",
-  "version": "1.3.1",
+  "version": "1.3.2",
   "description": "Let Claude use your Mac: screen, files and commands, with your approval on the Mac for every change. Free, local, no account. Needs the LaconIQ Corridor app on macOS 13 or later (https://corridor.laconiq.ai).",
   "author": {
     "name": "LACONIQ LLC",

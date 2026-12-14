@@ -553,7 +553,7 @@ public func registerV13ZeroConfigAndRemediationTests(_ runner: TestRunner) {
                 let stRaw = String(data: stOutP.fileHandleForReading.readDataToEndOfFile(), encoding: .utf8) ?? ""
                 let stJSON = try JSONSerialization.jsonObject(with: Data(stRaw.utf8)) as? [String: Any]
                 try checkEqual(stJSON?["ok"] as? Bool, true)
-                try checkEqual(stJSON?["version"] as? String, "1.3.1", "LaconIQCorridorApp must report version 1.3.1")
+                try checkEqual(stJSON?["version"] as? String, "1.3.2", "LaconIQCorridorApp must report version 1.3.2")
 
                 let emptyAppHome = dir.appendingPathComponent("app-empty-home", isDirectory: true)
                 try FileManager.default.createDirectory(at: emptyAppHome, withIntermediateDirectories: true)

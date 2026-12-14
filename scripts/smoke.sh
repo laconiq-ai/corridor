@@ -65,7 +65,7 @@ expect = {
     "package": "laconiq-corridor",
     "name": "LaconIQ Corridor",
     "command": "corridor",
-    "version": "1.3.1",
+    "version": "1.3.2",
     "app_id": "com.laconiq.corridor",
     "page": "https://corridor.laconiq.ai",
 }
@@ -77,7 +77,7 @@ if problems:
     for item in problems:
         sys.stderr.write(f"  {item}\n")
     sys.exit(1)
-print("smoke: binary answers as laconiq-corridor 1.3.1")
+print("smoke: binary answers as laconiq-corridor 1.3.2")
 PY
 
 printf 'smoke: mock approval\n'
@@ -223,7 +223,7 @@ expect_ignored "Sources/.DS_Store"
 expect_ignored "bin/laconiq-corridor"
 expect_ignored "laconiq-corridor"
 expect_ignored "corridor"
-expect_ignored "dist/laconiq-corridor-1.3.1-macos-universal.tar.gz"
+expect_ignored "dist/laconiq-corridor-1.3.2-macos-universal.tar.gz"
 expect_ignored ".env"
 expect_ignored ".env.local"
 expect_ignored "secrets.json"

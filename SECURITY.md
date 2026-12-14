@@ -28,4 +28,4 @@ We do not run a bug bounty program and do not promise a reward. We do read every
 
 ## Supported versions
 
-Security fixes go into the latest release. Current release: 1.3.1.
+Security fixes go into the latest release. Current release: 1.3.2.
