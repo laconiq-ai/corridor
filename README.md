@@ -37,6 +37,13 @@ corridor up --workspace ~/Projects/my-app
 
 Restart your AI app afterward. More help: [install guide](docs/install.md), [AI app setup](docs/clients.md).
 
+### Or add it from your AI app
+
+After steps 1 and 2, these work without `corridor up`:
+
+- **Codex:** `codex plugin marketplace add laconiq-ai/corridor`, then install LaconIQ Corridor from the plugin list.
+- **Gemini CLI:** `gemini extensions install https://github.com/laconiq-ai/corridor`
+
 <!-- DEMO: assets/demo.gif goes here -->
 
 ## What it can do

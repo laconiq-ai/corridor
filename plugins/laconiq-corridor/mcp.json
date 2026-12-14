@@ -1,0 +1,10 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "laconiq-corridor": {
+      "type": "stdio",
+      "command": "corridor",
+      "args": ["--profile", "commander", "--use-grants", "mcp"]
+    }
+  }
+}
