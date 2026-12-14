@@ -8,7 +8,7 @@
       "name": "laconiq-corridor",
       "source": {
         "source": "local",
-        "path": "./plugins/laconiq-corridor"
+        "path": "./plugins/laconiq-corridor-codex"
       },
       "policy": {
         "installation": "AVAILABLE",
