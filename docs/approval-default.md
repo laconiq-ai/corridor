@@ -72,7 +72,7 @@ The approval argument is the literal `true`. `allowPhysicalKeyboard` starts true
 
 - Nothing follows the program path. Help is printed. Exit `2`.
 - A separate `--session` or `-s` has no following argument. Exit `2`.
-- The arguments contain `--mcp`, or the first command word is `mcp`. Standard error receives `[INFO] Launching MCP stdio server mode. Typing is on. Handshake: laconiq-corridor 1.3.1`. Exit `0`.
+- The arguments contain `--mcp`, or the first command word is `mcp`. Standard error receives `[INFO] Launching MCP stdio server mode. Typing is on. Handshake: laconiq-corridor 1.3.2`. Exit `0`.
 - Global flags leave no command word. Help is printed. Exit `2`.
 - Parsing throws. Exit `2`.
 - The command is `help`. Exit `0`.

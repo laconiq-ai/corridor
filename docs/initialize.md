@@ -30,11 +30,11 @@ A successful initialize response has no `error` key. The example is broken acros
         "listChanged": false
       }
     },
-    "instructions": "Handshake: laconiq-corridor 1.3.1. LaconIQ Corridor is a free local Mac accessibility MCP server. The command is corridor. Page: https:\/\/corridor.laconiq.ai. It starts with no account and no broker file. Typing is enabled. Use desktop_snapshot to capture element references (@ref IDs), and interact using desktop_click, desktop_type, desktop_set_value, desktop_press, or desktop_focus. Mutating actions require a human approval ticket. A person runs corridor approve <ticketId>, then the caller retries with approval_ticket. MCP tools cannot approve tickets; a person approves in the Permissions Dashboard or with corridor approve. Any program with shell access as this Mac user can do what that user can, so do not give agents unsupervised shell access if approvals matter. Destructive shortcuts stay blocked.",
+    "instructions": "Handshake: laconiq-corridor 1.3.2. LaconIQ Corridor is a free local Mac accessibility MCP server. The command is corridor. Page: https:\/\/corridor.laconiq.ai. It starts with no account and no broker file. Typing is enabled. Use desktop_snapshot to capture element references (@ref IDs), and interact using desktop_click, desktop_type, desktop_set_value, desktop_press, or desktop_focus. Mutating actions require a human approval ticket. A person runs corridor approve <ticketId>, then the caller retries with approval_ticket. MCP tools cannot approve tickets; a person approves in the Permissions Dashboard or with corridor approve. Any program with shell access as this Mac user can do what that user can, so do not give agents unsupervised shell access if approvals matter. Destructive shortcuts stay blocked.",
     "protocolVersion": "2025-06-18",
     "serverInfo": {
       "name": "laconiq-corridor",
-      "version": "1.3.1"
+      "version": "1.3.2"
     }
   }
 }
@@ -63,17 +63,17 @@ The comparison is Swift `String` order (`>=`). It compares code points. It does 
 | Field | Constant | Value |
 | --- | --- | --- |
 | `name` | `CorridorIdentity.packageId` | `laconiq-corridor` |
-| `version` | `CorridorIdentity.version` | `1.3.1` |
+| `version` | `CorridorIdentity.version` | `1.3.2` |
 
 ## instructions
 
 `instructions` is one string. The handler fills it from `CorridorIdentity.handshake`, `displayName`, `command`, and `page`.
 
-`handshake` is the package id, a space, and the version: `laconiq-corridor 1.3.1`. `displayName` is LaconIQ Corridor. `command` is `corridor`. `page` is `https://corridor.laconiq.ai`. On the wire that page is written `https:\/\/corridor.laconiq.ai`.
+`handshake` is the package id, a space, and the version: `laconiq-corridor 1.3.2`. `displayName` is LaconIQ Corridor. `command` is `corridor`. `page` is `https://corridor.laconiq.ai`. On the wire that page is written `https:\/\/corridor.laconiq.ai`.
 
 The field value, before slash escaping, is:
 
-`Handshake: laconiq-corridor 1.3.1. LaconIQ Corridor is a free local Mac accessibility MCP server. The command is corridor. Page: https://corridor.laconiq.ai. It starts with no account and no broker file. Typing is enabled. Use desktop_snapshot to capture element references (@ref IDs), and interact using desktop_click, desktop_type, desktop_set_value, desktop_press, or desktop_focus. Mutating actions require a human approval ticket. A person runs corridor approve <ticketId>, then the caller retries with approval_ticket. MCP tools cannot approve tickets; a person approves in the Permissions Dashboard or with corridor approve. Any program with shell access as this Mac user can do what that user can, so do not give agents unsupervised shell access if approvals matter. Destructive shortcuts stay blocked.`
+`Handshake: laconiq-corridor 1.3.2. LaconIQ Corridor is a free local Mac accessibility MCP server. The command is corridor. Page: https://corridor.laconiq.ai. It starts with no account and no broker file. Typing is enabled. Use desktop_snapshot to capture element references (@ref IDs), and interact using desktop_click, desktop_type, desktop_set_value, desktop_press, or desktop_focus. Mutating actions require a human approval ticket. A person runs corridor approve <ticketId>, then the caller retries with approval_ticket. MCP tools cannot approve tickets; a person approves in the Permissions Dashboard or with corridor approve. Any program with shell access as this Mac user can do what that user can, so do not give agents unsupervised shell access if approvals matter. Destructive shortcuts stay blocked.`
 
 ## State
 

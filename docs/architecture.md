@@ -20,7 +20,7 @@ Any other command uses `CLIRunner` with the driver `main.swift` already chose. `
 
 `MCPServerEngine` reads newline-delimited JSON-RPC 2.0 on standard input and writes one JSON line per response on standard output. Diagnostics go to standard error.
 
-`initialize` answers with server name `laconiq-corridor` and version `1.3.1`. `ping` answers an empty result. `tools/list` returns `ToolRegistry.allTools`. `tools/call` canonicalizes the tool name (adds a `desktop_` prefix when it is missing, and turns hyphens into underscores) and `dispatchToolExecution` calls `DesktopService`.
+`initialize` answers with server name `laconiq-corridor` and version `1.3.2`. `ping` answers an empty result. `tools/list` returns `ToolRegistry.allTools`. `tools/call` canonicalizes the tool name (adds a `desktop_` prefix when it is missing, and turns hyphens into underscores) and `dispatchToolExecution` calls `DesktopService`.
 
 A call with no `id` is a notification. The engine writes no response for it. While the server is uninitialized, a request other than `initialize` or `ping` is rejected.
 

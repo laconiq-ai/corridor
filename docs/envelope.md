@@ -63,11 +63,11 @@ The encoder is a `JSONEncoder` with `.prettyPrinted` and `.sortedKeys`. Nil opti
   "data" : {
     "app_id" : "com.laconiq.corridor",
     "command" : "corridor",
-    "handshake" : "laconiq-corridor 1.3.1",
+    "handshake" : "laconiq-corridor 1.3.2",
     "name" : "LaconIQ Corridor",
     "package" : "laconiq-corridor",
     "page" : "https:\/\/corridor.laconiq.ai",
-    "version" : "1.3.1"
+    "version" : "1.3.2"
   },
   "ok" : true
 }

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/light.jpeg" alt="LaconIQ Corridor logo" width="128">
+  <img src="assets/corridor-macos-icon-1024.png" alt="LaconIQ Corridor app icon" width="128">
 </p>
 
 <h1 align="center">LaconIQ Corridor</h1>
@@ -10,40 +10,60 @@
 
 <p align="center">
   <a href="https://corridor.laconiq.ai/releases/LaconIQ-Corridor-1.3.2.dmg"><b>Download for Mac</b></a>
-  &nbsp;|&nbsp; Version 1.3.2 &nbsp;|&nbsp; macOS 13 or later &nbsp;|&nbsp; Free, Apache 2.0
+  &nbsp;|&nbsp;
+  <a href="https://corridor.laconiq.ai"><b>Portal (corridor.laconiq.ai)</b></a>
+  &nbsp;|&nbsp;
+  <a href="docs/install.md">Install guide</a>
 </p>
 
-LaconIQ Corridor is a free, local MCP server and command line tool. It lets AI apps such as Claude, Cursor and Codex see your screen, read and write files in folders you allow, and run commands. It runs on your Mac only. It needs no account and sends nothing to LaconIQ.
+<p align="center">
+  <sub>Version 1.3.2 &nbsp;|&nbsp; macOS 13 or later &nbsp;|&nbsp; Free, Apache 2.0</sub>
+</p>
+
+LaconIQ Corridor is a free, open-source (Apache 2.0) local MCP server and command-line tool for macOS. It lets AI apps such as Claude, Cursor, Codex, Gemini CLI, and Antigravity see your screen, read and write files in folders you allow, and run commands. The Mac app and MCP server run locally on your Mac, need no account, and send nothing to LaconIQ. The hosted portal at [corridor.laconiq.ai](https://corridor.laconiq.ai) is separate and optional, and is not part of this repository.
 
 ## How it works
 
 ```mermaid
 flowchart LR
-    A["AI app<br/>(Claude, Cursor, Codex)"] -->|asks| B["Corridor<br/>on your Mac"]
-    B -->|"you approve each action"| C["Your apps<br/>and files"]
+    subgraph Mac["Your Mac (local only, Apache 2.0)"]
+        direction LR
+        AI["AI App (Claude, Cursor, Codex)"] -->|"asks"| Corridor["Corridor on your Mac"]
+        Corridor -->|"holds request"| Approvals{"Approvals"}
+        Approvals -->|"approved"| Target["Your Mac Apps & Files"]
+    end
+
+    Portal["Portal (corridor.laconiq.ai)"]
+    Portal -.->|"optional viewing and downloads"| Corridor
+
+    style Portal stroke-dasharray: 5 5
 ```
 
-The AI app asks. Corridor holds the request until you approve it. Then it acts.
+The AI app asks. Corridor holds the request until you approve it. Then it acts. The optional hosted portal serves downloads and viewing only; nothing leaves your Mac in the local app.
 
-## Install in 3 steps
+## Quick Start
 
-1. **Open the .dmg and drag LaconIQ Corridor to Applications.** The app is signed and notarized by Apple.
-2. **Allow Accessibility.** Open the app and click the Accessibility button. Turn on LaconIQ Corridor in System Settings.
-3. **Run `corridor up`.** In Terminal, this connects your AI apps and opens the local dashboard.
+1. [Download `LaconIQ-Corridor-1.3.2.dmg`](https://corridor.laconiq.ai/releases/LaconIQ-Corridor-1.3.2.dmg) (signed and notarized by Apple), drag **LaconIQ Corridor** to **Applications**, open it, and allow Accessibility.
+2. Run one command in Terminal (click **Install / Update CLI** in the app first if `corridor` is not on your `PATH`):
 
 ```sh
-corridor up --workspace ~/Projects/my-app
+corridor up
 ```
 
-Restart your AI app afterward. More help: [install guide](docs/install.md), [AI app setup](docs/clients.md).
+`corridor up` sets up `~/Projects/my-app` with a 24-hour workspace grant, backs up and connects detected AI apps, and opens the local dashboard. Restart your AI app afterward.
 
-### Or add it from your AI app
+Pass `--workspace <dir>` to use another folder. More options: [install guide](docs/install.md), [AI app setup](docs/clients.md).
 
-After steps 1 and 2, these work without `corridor up`:
+<details>
+<summary><b>Alternative: add from your AI app (plugins)</b></summary>
+
+After installing the app and allowing Accessibility, these work without `corridor up`:
 
 - **Codex:** `codex plugin marketplace add laconiq-ai/corridor`, then install LaconIQ Corridor from the plugin list.
 - **Claude Code:** `/plugin marketplace add laconiq-ai/corridor`, then `/plugin install laconiq-corridor@laconiq`
 - **Gemini CLI:** `gemini extensions install https://github.com/laconiq-ai/corridor`
+
+</details>
 
 <!-- DEMO: assets/demo.gif goes here -->
 
@@ -70,7 +90,7 @@ Read more in [guardrails](docs/guardrails.md) and [approval](docs/approval.md). 
 
 ## Build from source
 
-You need Xcode or the Command Line Tools.
+**Prerequisite:** Xcode or Xcode Command Line Tools (`xcode-select --install`).
 
 ```sh
 swift build -c release
@@ -99,6 +119,15 @@ All three are signed with a Developer ID certificate (LACONIQ LLC, Team ID X93V4
 ## More docs
 
 [Install](docs/install.md) | [AI app setup](docs/clients.md) | [Tools](docs/tools.md) | [Files and commands](docs/commander.md) | [Troubleshooting](docs/troubleshooting.md) | [Uninstall](docs/uninstall.md) | [Limits](docs/limits.md) | [Changelog](CHANGELOG.md)
+
+## Contributing & Community
+
+Contributions are welcome! Whether you are fixing a bug, sharpening docs, improving an AI client plugin (Claude Code, Codex, Cursor, Gemini CLI), or sending a small pull request, we are glad to have your help.
+
+- **Contribute:** Read [CONTRIBUTING.md](CONTRIBUTING.md) for local build/test steps and PR guidelines (Apache License 2.0, no sign-off or DCO required).
+- **Bugs & ideas:** Open an issue on [GitHub Issues](https://github.com/laconiq-ai/corridor/issues) using the bug report or feature request template.
+- **Community standards:** Follow our [Code of Conduct](CODE_OF_CONDUCT.md).
+- **Security issues:** Please do not open a public issue. See [SECURITY.md](SECURITY.md) to report privately.
 
 ## License
 

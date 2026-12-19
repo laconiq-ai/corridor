@@ -12,7 +12,7 @@ A completed command prints a `CommandEnvelope`. `ok` is true, `command` is the v
 
 `version`, `status`, `doctor`, `permissions`, `list-apps`, `list-windows`, `snapshot`, `click`, `type`, `set-value`, `press`, `focus`, `approve`, `reject`, `ticket`, `diff`, `find`, `verify`, `takeover`, `release-takeover`, and `session-status`.
 
-`version`, `--version`, and `-v` print that envelope. `data.handshake` is `laconiq-corridor 1.3.1`.
+`version`, `--version`, and `-v` print that envelope. `data.handshake` is `laconiq-corridor 1.3.2`.
 
 `click`, `type`, `set-value`, `press`, and `focus` print a different object when the action is waiting on a person. `ok` is false and `status` is `approval_required`. The object includes the ticket id, the action, the digests, the expiry, and the approve instruction. The process exits `5`.
 
@@ -33,7 +33,7 @@ If encoding fails, that object is not written.
 - `Running with MockAccessibilityDriver (--mock engaged).` when `--mock` is set and `CLIRunner` is about to build `DesktopService` for a command.
 - `Accessibility permission: granted` or `Accessibility permission: denied`, from `status`.
 - `Accessibility trust: granted` or `Accessibility trust: denied`, from `doctor`.
-- `Launching MCP stdio server mode. Typing is on. Handshake: laconiq-corridor 1.3.1` when the verb `mcp` is handled inside `CLIRunner`. That path is [The mcp verb in CLIRunner](#the-mcp-verb-in-clirunner).
+- `Launching MCP stdio server mode. Typing is on. Handshake: laconiq-corridor 1.3.2` when the verb `mcp` is handled inside `CLIRunner`. That path is [The mcp verb in CLIRunner](#the-mcp-verb-in-clirunner).
 
 ### `[WARN]`
 
@@ -123,7 +123,7 @@ Startup can stop before `run`. `main.swift` then writes one stderr line and exit
 
 `main.swift` uses `CLIRunner` when the first argument is something other than `mcp` and `--mcp` is absent. If the verb that remains is `mcp`, `CLIRunner` writes this stderr note and exits `0`:
 
-`[INFO] Launching MCP stdio server mode. Typing is on. Handshake: laconiq-corridor 1.3.1`
+`[INFO] Launching MCP stdio server mode. Typing is on. Handshake: laconiq-corridor 1.3.2`
 
 `corridor --session work mcp` and `corridor --mock mcp` take this path. stdout receives no result. `CLIRunner` returns before `MCPServerEngine.run`, so stderr has this `[INFO]` line and no `[LACONIQ_MCP]` line.
 

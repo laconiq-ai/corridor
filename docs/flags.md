@@ -29,7 +29,7 @@ corridor --mock --mcp
 
 Each of those starts the engine. Once either check matches, the remaining arguments are left unread and are not operator commands. `engine.run()` runs, and the process exits `0`.
 
-`corridor --mock mcp` takes the operator path. Argument 1 is `--mock`, and `--mcp` is absent, so `main.swift` calls `CLIRunner.execute` with the mock driver. The runner removes `--mock`, sees `mcp` as its first command word, writes `[INFO] Launching MCP stdio server mode. Typing is on. Handshake: laconiq-corridor 1.3.1` to standard error, and returns `0`. `MCPServerEngine.run()` stays on the branch above.
+`corridor --mock mcp` takes the operator path. Argument 1 is `--mock`, and `--mcp` is absent, so `main.swift` calls `CLIRunner.execute` with the mock driver. The runner removes `--mock`, sees `mcp` as its first command word, writes `[INFO] Launching MCP stdio server mode. Typing is on. Handshake: laconiq-corridor 1.3.2` to standard error, and returns `0`. `MCPServerEngine.run()` stays on the branch above.
 
 On the engine path, typing is on for that launch. `main.swift` sets `allowPhysicalKeyboard` to `true`. Approval stays required: `requireApprovalForMutations` is `true`. Destructive shortcuts stay blocked inside the service.
 

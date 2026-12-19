@@ -476,7 +476,7 @@ class LocalDashboardController:
             mem_entries, memory_error = [], str(exc)
         audit_events, audit_integrity = verify_audit_log(self.storage_dir / "audit.jsonl")
         return {
-            "ok": True, "mode": "live", "version": "1.3.1", "dashboard_token": self.csrf_token,
+            "ok": True, "mode": "live", "version": "1.3.2", "dashboard_token": self.csrf_token,
             "config_dir": str(self.config_dir),
             "grants": grants, "memory": mem_entries, "memory_error": memory_error,
             "tickets": self.list_tickets(), "audit": audit_events, "audit_integrity": audit_integrity,

@@ -20,4 +20,4 @@ Approval sets a pending ticket to `approved`. A person runs `corridor approve <t
 
 ## Handshake
 
-The handshake is the package id, a space, and the version. The current string is `laconiq-corridor 1.3.1`. `corridor --version` prints it in the version envelope. Help text starts with it, and the MCP launch log prints it. The MCP `initialize` instructions begin with `Handshake:` and that string. `serverInfo.version` is the version alone; the handshake is the package id and the version together.
+The handshake is the package id, a space, and the version. The current string is `laconiq-corridor 1.3.2`. `corridor --version` prints it in the version envelope. Help text starts with it, and the MCP launch log prints it. The MCP `initialize` instructions begin with `Handshake:` and that string. `serverInfo.version` is the version alone; the handshake is the package id and the version together.

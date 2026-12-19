@@ -24,14 +24,14 @@ corridor approve <ticketId> -b <name>
 
 ## Description
 
-People read LaconIQ Corridor. It is a free local Mac accessibility tool and an MCP server. The command is `corridor`. Computers read `laconiq-corridor`. That string is the package name, the executable name, and the MCP server name. The app id is `com.laconiq.corridor`. The page is https://corridor.laconiq.ai. The handshake is `laconiq-corridor 1.3.1`.
+People read LaconIQ Corridor. It is a free local Mac accessibility tool and an MCP server. The command is `corridor`. Computers read `laconiq-corridor`. That string is the package name, the executable name, and the MCP server name. The app id is `com.laconiq.corridor`. The page is https://corridor.laconiq.ai. The handshake is `laconiq-corridor 1.3.2`.
 
 `corridor` with no arguments prints the help text on standard error and exits 2. `corridor --help`, `corridor -h`, and `corridor help` print that same text and exit 0. Standard output stays empty.
 
 The help text begins:
 
 ```
-laconiq-corridor 1.3.1
+laconiq-corridor 1.3.2
 LaconIQ Corridor — free local Mac accessibility tool and MCP server
 
 Package: laconiq-corridor
@@ -75,12 +75,12 @@ When standard input reaches EOF, the process prints `Standard input EOF reached.
 | `2025-06-18` | `2025-06-18` |
 | `2025-11-25` | `2025-06-18` |
 
-`capabilities` is `{"tools":{"listChanged":false}}`. `serverInfo.name` is `laconiq-corridor`. `serverInfo.version` is `1.3.1`.
+`capabilities` is `{"tools":{"listChanged":false}}`. `serverInfo.name` is `laconiq-corridor`. `serverInfo.version` is `1.3.2`.
 
 The instructions string is:
 
 ```
-Handshake: laconiq-corridor 1.3.1. LaconIQ Corridor is a free local Mac accessibility MCP server. The command is corridor. Page: https://corridor.laconiq.ai. It starts with no account and no broker file. Typing is enabled. Use desktop_snapshot to capture element references (@ref IDs), and interact using desktop_click, desktop_type, desktop_set_value, desktop_press, or desktop_focus. Mutating actions require a human approval ticket. A person runs corridor approve <ticketId>, then the caller retries with approval_ticket. MCP tools cannot approve tickets; a person approves in the Permissions Dashboard or with corridor approve. Any program with shell access as this Mac user can do what that user can, so do not give agents unsupervised shell access if approvals matter. Destructive shortcuts stay blocked.
+Handshake: laconiq-corridor 1.3.2. LaconIQ Corridor is a free local Mac accessibility MCP server. The command is corridor. Page: https://corridor.laconiq.ai. It starts with no account and no broker file. Typing is enabled. Use desktop_snapshot to capture element references (@ref IDs), and interact using desktop_click, desktop_type, desktop_set_value, desktop_press, or desktop_focus. Mutating actions require a human approval ticket. A person runs corridor approve <ticketId>, then the caller retries with approval_ticket. MCP tools cannot approve tickets; a person approves in the Permissions Dashboard or with corridor approve. Any program with shell access as this Mac user can do what that user can, so do not give agents unsupervised shell access if approvals matter. Destructive shortcuts stay blocked.
 ```
 
 After the `notifications/initialized` notification, `tools/list` returns these 17 names:
@@ -133,17 +133,17 @@ A mode `0600` file that is not a JSON object:
   "data" : {
     "app_id" : "com.laconiq.corridor",
     "command" : "corridor",
-    "handshake" : "laconiq-corridor 1.3.1",
+    "handshake" : "laconiq-corridor 1.3.2",
     "name" : "LaconIQ Corridor",
     "package" : "laconiq-corridor",
     "page" : "https:\/\/corridor.laconiq.ai",
-    "version" : "1.3.1"
+    "version" : "1.3.2"
   },
   "ok" : true
 }
 ```
 
-`data.handshake` is the package id and the version, `laconiq-corridor 1.3.1`. `data.version` is `1.3.1`. `data.name` is the display name. The help line for `--version` is `Print version and handshake (laconiq-corridor 1.3.1)`.
+`data.handshake` is the package id and the version, `laconiq-corridor 1.3.2`. `data.version` is `1.3.2`. `data.name` is the display name. The help line for `--version` is `Print version and handshake (laconiq-corridor 1.3.2)`.
 
 ## doctor
 
