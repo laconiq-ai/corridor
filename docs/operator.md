@@ -13,7 +13,7 @@ corridor --mock mcp
 The arguments are `--mock`, then `mcp`. The first argument is `--mock`, and `--mcp` is absent, so `MCPServerEngine` stays unstarted. `CLIRunner` strips `--mock`, sees the verb `mcp`, writes one line to standard error, and exits `0`:
 
 ```text
-[INFO] Launching MCP stdio server mode. Typing is on. Handshake: laconiq-corridor 1.3.1
+[INFO] Launching MCP stdio server mode. Typing is on. Handshake: laconiq-corridor 1.3.2
 ```
 
 That return is the whole command. `execute` leaves before `parseCommand`, before `DesktopService`, and before the mock-driver log. Standard input stays unread. `MockAccessibilityDriver` is constructed in `main.swift` and then unused. No tool call runs.
@@ -244,7 +244,7 @@ corridor --version
 corridor -v
 ```
 
-Prints JSON for the command `version` and exits `0`. The data fields are `handshake` (`laconiq-corridor 1.3.1`), `version` (`1.3.1`), `name` (`LaconIQ Corridor`), `package` (`laconiq-corridor`), `command` (`corridor`), `app_id` (`com.laconiq.corridor`), and `page` (`https://corridor.laconiq.ai`). On `set-value`, `-v` is the value flag.
+Prints JSON for the command `version` and exits `0`. The data fields are `handshake` (`laconiq-corridor 1.3.2`), `version` (`1.3.2`), `name` (`LaconIQ Corridor`), `package` (`laconiq-corridor`), `command` (`corridor`), `app_id` (`com.laconiq.corridor`), and `page` (`https://corridor.laconiq.ai`). On `set-value`, `-v` is the value flag.
 
 ## Exit codes
 

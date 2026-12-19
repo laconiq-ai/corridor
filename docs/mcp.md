@@ -1,6 +1,6 @@
 # MCP
 
-LaconIQ Corridor starts its MCP server with the `mcp` subcommand. The process reads newline-delimited JSON-RPC 2.0 on standard input and writes one JSON object per line on standard output. The handshake name is `laconiq-corridor`. The handshake version is `1.3.1`.
+LaconIQ Corridor starts its MCP server with the `mcp` subcommand. The process reads newline-delimited JSON-RPC 2.0 on standard input and writes one JSON object per line on standard output. The handshake name is `laconiq-corridor`. The handshake version is `1.3.2`.
 
 ## Launch
 
@@ -19,11 +19,11 @@ That launch sets `allowPhysicalKeyboard` to true, so typing is on. It sets `requ
 
 `CLIRunner` owns a launch whose first token is a flag and whose verb is `mcp`. `corridor --session work mcp` and `corridor --mock mcp` take that path. Standard error receives this line, and the process exits `0`:
 
-`[INFO] Launching MCP stdio server mode. Typing is on. Handshake: laconiq-corridor 1.3.1`
+`[INFO] Launching MCP stdio server mode. Typing is on. Handshake: laconiq-corridor 1.3.2`
 
 `MCPServerEngine` stays unstarted on that path. Arguments after a real `mcp` launch are not a session selector. Each tool call carries its own `session_id`. Where a schema gives a default, that default is `default`.
 
-Help prints the handshake on the `mcp` line: `Launch the MCP server. Typing is on. Handshake: laconiq-corridor 1.3.1`.
+Help prints the handshake on the `mcp` line: `Launch the MCP server. Typing is on. Handshake: laconiq-corridor 1.3.2`.
 
 ## Startup failures
 
@@ -47,7 +47,7 @@ The timestamp comes from `ISO8601DateFormatter`. The first diagnostic is `Starti
 
 ## Handshake
 
-The opening request is `initialize`. In the result, `serverInfo.name` is `laconiq-corridor` and `serverInfo.version` is `1.3.1`. Those values are `CorridorIdentity.packageId` and `CorridorIdentity.version`. The handshake string is `laconiq-corridor 1.3.1`, which is `CorridorIdentity.handshake`.
+The opening request is `initialize`. In the result, `serverInfo.name` is `laconiq-corridor` and `serverInfo.version` is `1.3.2`. Those values are `CorridorIdentity.packageId` and `CorridorIdentity.version`. The handshake string is `laconiq-corridor 1.3.2`, which is `CorridorIdentity.handshake`.
 
 ```json
 {"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2025-06-18"}}
@@ -65,7 +65,7 @@ The result fields are `protocolVersion`, `capabilities`, `serverInfo`, and `inst
   },
   "serverInfo": {
     "name": "laconiq-corridor",
-    "version": "1.3.1"
+    "version": "1.3.2"
   }
 }
 ```
@@ -74,7 +74,7 @@ The result fields are `protocolVersion`, `capabilities`, `serverInfo`, and `inst
 
 The supported protocol versions are `2025-06-18` and `2024-11-05`. A requested version in that list is returned unchanged. Any other requested string that compares greater than or equal to `2025-06-18` is answered as `2025-06-18`. A missing `protocolVersion`, or any other string, is answered as `2024-11-05`. The comparison is Swift string order.
 
-`instructions` begins `Handshake: laconiq-corridor 1.3.1.` It names the display name, the command `corridor`, and the page https://corridor.laconiq.ai. It also says the launch has no account and no broker file, and that typing is enabled.
+`instructions` begins `Handshake: laconiq-corridor 1.3.2.` It names the display name, the command `corridor`, and the page https://corridor.laconiq.ai. It also says the launch has no account and no broker file, and that typing is enabled.
 
 `initialize` sets the server state to `initializing`. `tools/list` and `tools/call` are accepted in that state. The client then sends `notifications/initialized` or `initialized`. Either notification sets the state to `initialized` and writes `Received initialized notification. Server is active.` on standard error. Those notifications produce no standard output line.
 

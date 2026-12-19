@@ -8,12 +8,14 @@ Corridor is a local tool for macOS 13 or later. Please keep changes macOS-only. 
 
 ## Build and test
 
+**Prerequisite:** Xcode or Xcode Command Line Tools (`xcode-select --install`).
+
 ```sh
-swift build
+swift build -c release
 scripts/test.sh
 ```
 
-`scripts/test.sh` builds the test runner and runs all tests. Please run it before you open a pull request, and add a test for any behaviour you change.
+`scripts/test.sh` builds and runs the pure-Swift test runner (`laconiq-corridor-tests`) in a temporary directory without driving your live GUI. Please run it before you open a pull request, and add a test for any behaviour you change.
 
 ## Pull requests
 

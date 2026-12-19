@@ -76,6 +76,8 @@ The 1.3.2 packages are signed with a Developer ID certificate (LACONIQ LLC, Team
 
 ## Option 3: Build from Source
 
+**Prerequisite:** Xcode or Xcode Command Line Tools (`xcode-select --install`).
+
 `Package.swift` targets macOS 13, names one executable (`laconiq-corridor`), and lists no third-party dependencies.
 
 ```sh

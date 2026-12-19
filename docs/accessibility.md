@@ -1,13 +1,13 @@
 # Accessibility Setup (`LaconIQ Corridor.app` Trust Boundary)
 
-LaconIQ Corridor (`1.3.1`) uses the macOS Accessibility API (`AXUIElement`) to inspect application windows and perform human-approved UI actions.
+LaconIQ Corridor (`1.3.2`) uses the macOS Accessibility API (`AXUIElement`) to inspect application windows and perform human-approved UI actions.
 
 ## Recommended Customer Path: Grant Accessibility Only to `LaconIQ Corridor.app`
 
 Never grant broad macOS Accessibility control to a general-purpose terminal (`Terminal.app`, `iTerm2`, `cmux`) just to use Corridor. Instead, keep **`LaconIQ Corridor.app`** (`com.laconiq.corridor`) as your single macOS Accessibility trust boundary:
 
 1. Move **LaconIQ Corridor.app** into `/Applications` and open it from Finder (or `open -a "LaconIQ Corridor"`).
-2. Click **Open / Check Accessibility** inside the **LaconIQ Corridor 1.3.1** window.
+2. Click **Open / Check Accessibility** inside the **LaconIQ Corridor 1.3.2** window.
 3. In **System Settings -> Privacy & Security -> Accessibility**, toggle **LaconIQ Corridor** on.
 4. Keep **LaconIQ Corridor.app** open in the background. Its built-in loopback Accessibility Broker (`127.0.0.1`, `0o600` `local-app-broker.json`) automatically serves all connected desktop AI clients (`Claude Desktop`, `Claude Code`, `Cursor`, `OpenAI Codex`, `Gemini CLI`, `Antigravity`) without granting Accessibility to any terminal or AI client app.
 

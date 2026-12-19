@@ -2,7 +2,7 @@
 
 LaconIQ Corridor prints one help text for `corridor help`, `corridor --help`, and `corridor -h`. All three write that text to standard error and exit 0. Standard output stays empty.
 
-`printHelp()` in `Sources/LaconiqCore/CLI/CLIRunner.swift` builds the text. `parseCommand` treats `help`, `--help`, and `-h` as the same verb. The handshake, package, command, app id, and page come from `CorridorIdentity` in `Sources/LaconiqCore/CorridorIdentity.swift`. The handshake is `laconiq-corridor 1.3.1`. The writer appends one newline and writes the text to standard error. The usage line is always `corridor <command> [options]`. Invoking the binary as `laconiq-corridor` prints the same text.
+`printHelp()` in `Sources/LaconiqCore/CLI/CLIRunner.swift` builds the text. `parseCommand` treats `help`, `--help`, and `-h` as the same verb. The handshake, package, command, app id, and page come from `CorridorIdentity` in `Sources/LaconiqCore/CorridorIdentity.swift`. The handshake is `laconiq-corridor 1.3.2`. The writer appends one newline and writes the text to standard error. The usage line is always `corridor <command> [options]`. Invoking the binary as `laconiq-corridor` prints the same text.
 
 Words after `help`, `--help`, or `-h` are left unread. `corridor help extra` still prints this text and exits 0. Flags that the runner removes before the verb may sit on the same launch: `--mock`, `--enable-keyboard`, `--allow-physical-keyboard`, `-k`, and `--session <id>` or `-s <id>` (including the `--session=<id>` and `-s=<id>` forms). The help text still prints, and the exit is still 0.
 
@@ -15,7 +15,7 @@ A `--session` or `-s` with no value exits 2. Standard error gets `[ERROR] Missin
 ## What it prints
 
 ```
-laconiq-corridor 1.3.1
+laconiq-corridor 1.3.2
 LaconIQ Corridor: free local Mac accessibility tool and MCP server
 
 Package: laconiq-corridor
@@ -64,7 +64,7 @@ COMMANDS:
   permissions list|grant|revoke|revoke-all  Manage time-boxed workspace grants (a person runs this)
   memory list|set|delete                    Manage opt-in workspace setup notes
   version                                   Print version and handshake
-  mcp                                       Launch the MCP server. Typing is on. Handshake: laconiq-corridor 1.3.1
+  mcp                                       Launch the MCP server. Typing is on. Handshake: laconiq-corridor 1.3.2
 
 GLOBAL OPTIONS:
   --mock                                    Run against the in-memory mock driver
@@ -76,7 +76,7 @@ GLOBAL OPTIONS:
   --session <id>, -s <id>                   Session namespace (default: "default")
   --format json                             Structured output format (default: json)
   --help, -h                                Print this help message
-  --version, -v                             Print version and handshake (laconiq-corridor 1.3.1)
+  --version, -v                             Print version and handshake (laconiq-corridor 1.3.2)
 
 DOCUMENTED EXIT CODES:
   0: Success (action confirmed or data retrieved)
@@ -120,7 +120,7 @@ The `COMMANDS` block lists these thirty-seven lines, in this order. The parser a
 - `permissions list|grant|revoke|revoke-all`. Manage time-boxed workspace grants (a person runs this).
 - `memory list|set|delete`. Manage opt-in workspace setup notes.
 - `version`. Print version and handshake.
-- `mcp`. Launch the MCP server. Typing is on. Handshake: `laconiq-corridor 1.3.1`.
+- `mcp`. Launch the MCP server. Typing is on. Handshake: `laconiq-corridor 1.3.2`.
 
 ## Global options
 
@@ -134,7 +134,7 @@ The `GLOBAL OPTIONS` block lists these lines.
 - `--session <id>`, `-s <id>`. Session namespace (default: "default").
 - `--format json`. Structured output format (default: json).
 - `--help`, `-h`. Print this help message.
-- `--version`, `-v`. Print version and handshake (`laconiq-corridor 1.3.1`).
+- `--version`, `-v`. Print version and handshake (`laconiq-corridor 1.3.2`).
 
 `version`, `--version`, and `-v` print version JSON and exit 0.
 

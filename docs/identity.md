@@ -19,12 +19,12 @@ The enum declares eight constants and three functions.
 public static let displayName = "LaconIQ Corridor"
 public static let packageId = "laconiq-corridor"
 /// MCP `serverInfo.version`. `corridor version` reports this with the handshake.
-public static let version = "1.3.1"
+public static let version = "1.3.2"
 public static let command = "corridor"
 public static let appId = "com.laconiq.corridor"
 public static let page = "https://corridor.laconiq.ai"
 
-/// Handshake shown to users: package id and version (`laconiq-corridor 1.3.1`).
+/// Handshake shown to users: package id and version (`laconiq-corridor 1.3.2`).
 public static let handshake = "\(packageId) \(version)"
 
 /// One lifetime for approval tickets and element locators: 15 minutes.
@@ -35,7 +35,7 @@ public static let expiryWindow: TimeInterval = 900
 
 `packageId` is `laconiq-corridor`.
 
-`version` is `1.3.1`. The comment on that constant says it is the MCP `serverInfo.version`, and that `corridor version` reports this value with the handshake.
+`version` is `1.3.2`. The comment on that constant says it is the MCP `serverInfo.version`, and that `corridor version` reports this value with the handshake.
 
 `command` is `corridor`.
 
@@ -43,7 +43,7 @@ public static let expiryWindow: TimeInterval = 900
 
 `page` is `https://corridor.laconiq.ai`.
 
-`handshake` is the expression `"\(packageId) \(version)"`. That is `packageId`, one space, and `version`, so the value is `laconiq-corridor 1.3.1`. The comment on that constant says the handshake shown to users is the package id and version (`laconiq-corridor 1.3.1`).
+`handshake` is the expression `"\(packageId) \(version)"`. That is `packageId`, one space, and `version`, so the value is `laconiq-corridor 1.3.2`. The comment on that constant says the handshake shown to users is the package id and version (`laconiq-corridor 1.3.2`).
 
 `expiryWindow` is a `TimeInterval` with the value `900`. The comment on that constant says this is one lifetime for approval tickets and element locators: 15 minutes.
 

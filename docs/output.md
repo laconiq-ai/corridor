@@ -8,8 +8,8 @@ The executable `laconiq-corridor` prints one object when an argument is `version
 
 `ok` is true. `command` is `version`. `data` has these fields:
 
-- `handshake` is `laconiq-corridor 1.3.1`.
-- `version` is `1.3.1`.
+- `handshake` is `laconiq-corridor 1.3.2`.
+- `version` is `1.3.2`.
 - `name` is `LaconIQ Corridor`.
 - `package` is `laconiq-corridor`.
 - `command` is `corridor`.
@@ -22,11 +22,11 @@ The executable `laconiq-corridor` prints one object when an argument is `version
   "data" : {
     "app_id" : "com.laconiq.corridor",
     "command" : "corridor",
-    "handshake" : "laconiq-corridor 1.3.1",
+    "handshake" : "laconiq-corridor 1.3.2",
     "name" : "LaconIQ Corridor",
     "package" : "laconiq-corridor",
     "page" : "https:\/\/corridor.laconiq.ai",
-    "version" : "1.3.1"
+    "version" : "1.3.2"
   },
   "ok" : true
 }
